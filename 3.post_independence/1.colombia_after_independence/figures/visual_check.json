@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 2)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "colombia_after_independence_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp upright equal-area vector map of Colombia (1819-2026) including San Andres and Providencia; seven city callouts (Bogota, Medellin, Cali, Barranquilla, Cartagena, Bucaramanga, Cucuta) and 3-column bottom legend sit completely unclipped with zero overlap."
+    },
+    {
+      "file": "colombia_after_independence_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel Colombia figure: Panel A plots total growth to 52,7M alongside four leading sub-regions with clear upper-left legend; Panel B ranks 2024 densities from Bogota Capital District (2.205) to Bolivar (91) using European numerals and clean km^2 axis."
+    },
+    {
+      "file": "colombia_after_independence_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A bars rank twelve Colombian settlements from Bogota (Metro) at 9,98M to Cali (Metro) at 709,4k with full headroom; Panel B log-log rank-size plot (n=1.127, alpha=1,07, R^2=0,99) uses plain human log ticks (1k to 10M) and rendered MathText."
+    }
+  ]
+}

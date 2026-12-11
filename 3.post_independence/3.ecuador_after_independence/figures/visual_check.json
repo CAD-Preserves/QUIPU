@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 2)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "ecuador_after_independence_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Upright equal-area vector map of Ecuador (1830-2026) with a dedicated framed Galapagos Islands inset at upper left; all seven mainland callouts (Quito metropolitan district through Cuenca) stay inside spines without colliding with each other or the inset border."
+    },
+    {
+      "file": "ecuador_after_independence_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A charts Ecuador population from 1889 to 2022 up to 17M with European decimal y-ticks (2,5M steps) and clear upper-left legend; Panel B ranks 2022 provincial densities from Pichincha (353) to Chimborazo (77) with generous right headroom."
+    },
+    {
+      "file": "ecuador_after_independence_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A horizontal bars display twelve Ecuadorian settlements from Guayaquil (Metro) at 3,67M to Machala at 324,1k on a 0-4,5M axis; Panel B rank-size plot (n=267, alpha=1,06, R^2=0,98) keeps its bottom-left MathText legend completely free of scatter points."
+    }
+  ]
+}

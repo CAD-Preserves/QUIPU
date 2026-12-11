@@ -1,0 +1,3603 @@
+{
+  "pre_columbian_northern_andes": {
+    "index": 1,
+    "key": "pre_columbian_northern_andes",
+    "folder": "1.pre_columbian/1.pre_columbian_northern_andes",
+    "itinerary_title": "Pre-Columbian Northern Andes and Caribbean Coast",
+    "subtitle": "Magdalena-Cauca, Caribbean Littoral, Pacific Valdivia and Orinoco, 10000BC-1500AD",
+    "domain": [
+      -10000,
+      1500
+    ],
+    "total_area_km2": 2044303.5,
+    "benchmark_years": [
+      -10000,
+      -9000,
+      -8000,
+      -7000,
+      -6000,
+      -5000,
+      -4000,
+      -3000,
+      -2000,
+      -1000,
+      0,
+      200,
+      400,
+      600,
+      800,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1500
+    ],
+    "domain_totals": {
+      "-10000": 24900,
+      "-9000": 41500,
+      "-8000": 62250,
+      "-7000": 91300,
+      "-6000": 141100,
+      "-5000": 215800,
+      "-4000": 323700,
+      "-3000": 477250,
+      "-2000": 726250,
+      "-1000": 1099750,
+      "0": 1743000,
+      "200": 2033500,
+      "400": 2344750,
+      "600": 2676750,
+      "800": 3029500,
+      "1000": 3382250,
+      "1100": 3548250,
+      "1200": 3714250,
+      "1300": 3880250,
+      "1400": 4025500,
+      "1500": 4150000
+    },
+    "subregion_count": 5,
+    "subregions_compact": [
+      {
+        "id": "na_magdalena_cauca_muisca",
+        "name": "Magdalena–Cauca Basin (Muisca, Quimbaya & Tolima)",
+        "area_km2": 271179.8,
+        "pop_start": 9300,
+        "pop_end": 1550000
+      },
+      {
+        "id": "na_caribbean_maracaibo_tairona",
+        "name": "Caribbean–Maracaibo Littoral (Tairona, Sinú & Caquetío)",
+        "area_km2": 351367.6,
+        "pop_start": 5700,
+        "pop_end": 950000
+      },
+      {
+        "id": "na_pacific_equatorial_valdivia",
+        "name": "Equatorial Pacific & Chocó–Esmeraldas (Valdivia, Tumaco & Manteño)",
+        "area_km2": 132374.7,
+        "pop_start": 4680,
+        "pop_end": 780000
+      },
+      {
+        "id": "na_orinoco_llanos_guayana",
+        "name": "Orinoco Llanos & Western Guayana Drainage",
+        "area_km2": 931617.2,
+        "pop_start": 3120,
+        "pop_end": 520000
+      },
+      {
+        "id": "na_nw_amazon_foothills",
+        "name": "Caquetá–Putumayo–Vaupés Piedmont",
+        "area_km2": 357764.3,
+        "pop_start": 2100,
+        "pop_end": 350000
+      }
+    ],
+    "settlement_count": 2139,
+    "countries": [
+      "Colombia",
+      "Ecuador",
+      "Peru",
+      "Venezuela"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 0.85,
+    "top_10_settlements": [
+      {
+        "name": "Bacatá",
+        "country": "Colombia",
+        "peak_year": 1500,
+        "peak_pop": 31500
+      },
+      {
+        "name": "Hunza",
+        "country": "Colombia",
+        "peak_year": 1500,
+        "peak_pop": 23400
+      },
+      {
+        "name": "Sugamuxi",
+        "country": "Colombia",
+        "peak_year": 1500,
+        "peak_pop": 17800
+      },
+      {
+        "name": "Finzenú",
+        "country": "Colombia",
+        "peak_year": 800,
+        "peak_pop": 12800
+      },
+      {
+        "name": "Pocigüeica",
+        "country": "Colombia",
+        "peak_year": 1500,
+        "peak_pop": 11650
+      },
+      {
+        "name": "Chía",
+        "country": "Colombia",
+        "peak_year": 1500,
+        "peak_pop": 11400
+      },
+      {
+        "name": "Duitama",
+        "country": "Colombia",
+        "peak_year": 1500,
+        "peak_pop": 10950
+      },
+      {
+        "name": "Panzenú",
+        "country": "Colombia",
+        "peak_year": 900,
+        "peak_pop": 9870
+      },
+      {
+        "name": "Zipaquirá",
+        "country": "Colombia",
+        "peak_year": 1500,
+        "peak_pop": 9650
+      },
+      {
+        "name": "Bonda",
+        "country": "Colombia",
+        "peak_year": 1500,
+        "peak_pop": 9180
+      }
+    ],
+    "hgis_row_count": 0,
+    "archival_pdf_count": 18
+  },
+  "pre_columbian_central_andes": {
+    "index": 2,
+    "key": "pre_columbian_central_andes",
+    "folder": "1.pre_columbian/2.pre_columbian_central_andes",
+    "itinerary_title": "Pre-Columbian Central Andes",
+    "subtitle": "North and Central Coast, Sierra, Altiplano and Titicaca Basin to 1438AD",
+    "domain": [
+      -10000,
+      1438
+    ],
+    "total_area_km2": 2230562.2,
+    "benchmark_years": [
+      -10000,
+      -9000,
+      -8000,
+      -7000,
+      -6000,
+      -5000,
+      -4000,
+      -3000,
+      -2000,
+      -1000,
+      0,
+      200,
+      400,
+      600,
+      800,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1438
+    ],
+    "domain_totals": {
+      "-10000": 28800,
+      "-9000": 50400,
+      "-8000": 79200,
+      "-7000": 122400,
+      "-6000": 188650,
+      "-5000": 303850,
+      "-4000": 478100,
+      "-3000": 756000,
+      "-2000": 1180750,
+      "-1000": 1864750,
+      "0": 3168000,
+      "200": 3837750,
+      "400": 4608500,
+      "600": 5487500,
+      "800": 6215000,
+      "1000": 6365750,
+      "1100": 6321500,
+      "1200": 6559000,
+      "1300": 6854250,
+      "1400": 7084750,
+      "1438": 7200000
+    },
+    "subregion_count": 6,
+    "subregions_compact": [
+      {
+        "id": "ca_north_coast_moche_chimu",
+        "name": "North & Central Pacific Coast (Caral, Moche & Chimú)",
+        "area_km2": 194635.5,
+        "pop_start": 6600,
+        "pop_end": 1650000
+      },
+      {
+        "id": "ca_south_coast_nazca_chincha",
+        "name": "South Coast & Atacama Valleys (Paracas, Nazca & Chincha)",
+        "area_km2": 85213.6,
+        "pop_start": 2480,
+        "pop_end": 620000
+      },
+      {
+        "id": "ca_central_sierra_wari_chanka",
+        "name": "Central Sierra (Chavín, Wari, Chanka & Early Cusco)",
+        "area_km2": 253971.0,
+        "pop_start": 8600,
+        "pop_end": 2150000
+      },
+      {
+        "id": "ca_titicaca_altiplano_tiwanaku",
+        "name": "Titicaca–Poopó Altiplano (Tiwanaku & Aymara Señoríos)",
+        "area_km2": 529905.1,
+        "pop_start": 5800,
+        "pop_end": 1450000
+      },
+      {
+        "id": "ca_equatorial_sierra_canari",
+        "name": "Equatorial Sierra & Guayas (Cañari, Puruhá & Caranqui)",
+        "area_km2": 181000.1,
+        "pop_start": 3120,
+        "pop_end": 780000
+      },
+      {
+        "id": "ca_eastern_montana_yungas",
+        "name": "Eastern Montaña, Chachapoya & Yungas Slopes",
+        "area_km2": 985836.8,
+        "pop_start": 2200,
+        "pop_end": 550000
+      }
+    ],
+    "settlement_count": 3139,
+    "countries": [
+      "Argentina",
+      "Bolivia",
+      "Chile",
+      "Colombia",
+      "Ecuador",
+      "Peru"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 0.58,
+    "top_10_settlements": [
+      {
+        "name": "Chan Chan",
+        "country": "Peru",
+        "peak_year": 1400,
+        "peak_pop": 42500
+      },
+      {
+        "name": "Wari",
+        "country": "Peru",
+        "peak_year": 850,
+        "peak_pop": 38400
+      },
+      {
+        "name": "Tiwanaku",
+        "country": "Bolivia",
+        "peak_year": 800,
+        "peak_pop": 34200
+      },
+      {
+        "name": "Qosqo Killke",
+        "country": "Peru",
+        "peak_year": 1430,
+        "peak_pop": 21800
+      },
+      {
+        "name": "Pachacamac",
+        "country": "Peru",
+        "peak_year": 1400,
+        "peak_pop": 19400
+      },
+      {
+        "name": "La Centinela Chincha",
+        "country": "Peru",
+        "peak_year": 1400,
+        "peak_pop": 18900
+      },
+      {
+        "name": "Huacas de Moche",
+        "country": "Peru",
+        "peak_year": 600,
+        "peak_pop": 18600
+      },
+      {
+        "name": "Cajamarquilla",
+        "country": "Peru",
+        "peak_year": 800,
+        "peak_pop": 14800
+      },
+      {
+        "name": "Quito Pre-Inca",
+        "country": "Ecuador",
+        "peak_year": 1430,
+        "peak_pop": 14800
+      },
+      {
+        "name": "Túcume",
+        "country": "Peru",
+        "peak_year": 1400,
+        "peak_pop": 14200
+      }
+    ],
+    "hgis_row_count": 0,
+    "archival_pdf_count": 19
+  },
+  "inca_empire_tawantinsuyu": {
+    "index": 3,
+    "key": "inca_empire_tawantinsuyu",
+    "folder": "1.pre_columbian/3.inca_empire_tawantinsuyu",
+    "itinerary_title": "The Inca Empire (Tawantinsuyu)",
+    "subtitle": "Chinchaysuyu, Antisuyu, Cuntisuyu and Qullasuyu under Imperial Rule, 1438-1532",
+    "domain": [
+      1438,
+      1532
+    ],
+    "total_area_km2": 2019488.2,
+    "benchmark_years": [
+      1438,
+      1470,
+      1500,
+      1525,
+      1532
+    ],
+    "domain_totals": {
+      "1438": 1240000,
+      "1470": 5200000,
+      "1500": 8200000,
+      "1525": 9450000,
+      "1532": 8340000
+    },
+    "subregion_count": 5,
+    "subregions_compact": [
+      {
+        "id": "inca_cuzco_heartland",
+        "name": "Cusco Imperial Heartland",
+        "area_km2": 5511.6,
+        "pop_start": 320000,
+        "pop_end": 460000
+      },
+      {
+        "id": "inca_chinchaysuyu",
+        "name": "Chinchaysuyu (Northern & Central Andes to Ancasmayo)",
+        "area_km2": 586590.5,
+        "pop_start": 450000,
+        "pop_end": 3950000
+      },
+      {
+        "id": "inca_collasuyu",
+        "name": "Collasuyu (Altiplano, Charcas, Tucumán & Central Chile)",
+        "area_km2": 1084732.6,
+        "pop_start": 280000,
+        "pop_end": 2780000
+      },
+      {
+        "id": "inca_contisuyu",
+        "name": "Contisuyu (Southwestern Pacific Slope & Arequipa)",
+        "area_km2": 147720.2,
+        "pop_start": 110000,
+        "pop_end": 670000
+      },
+      {
+        "id": "inca_antisuyu",
+        "name": "Antisuyu (Eastern Ceja de Selva & Montaña Frontier)",
+        "area_km2": 194933.3,
+        "pop_start": 80000,
+        "pop_end": 480000
+      }
+    ],
+    "settlement_count": 3130,
+    "countries": [
+      "Argentina",
+      "Bolivia",
+      "Chile",
+      "Colombia",
+      "Ecuador",
+      "Peru"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 0.58,
+    "top_10_settlements": [
+      {
+        "name": "Cusco",
+        "country": "Peru",
+        "peak_year": 1530,
+        "peak_pop": 145000
+      },
+      {
+        "name": "Tomebamba",
+        "country": "Ecuador",
+        "peak_year": 1530,
+        "peak_pop": 46800
+      },
+      {
+        "name": "Quito",
+        "country": "Ecuador",
+        "peak_year": 1530,
+        "peak_pop": 44600
+      },
+      {
+        "name": "Chan Chan Inca",
+        "country": "Peru",
+        "peak_year": 1470,
+        "peak_pop": 36400
+      },
+      {
+        "name": "Hatun Xauxa",
+        "country": "Peru",
+        "peak_year": 1530,
+        "peak_pop": 32400
+      },
+      {
+        "name": "Pachacamac Inca",
+        "country": "Peru",
+        "peak_year": 1530,
+        "peak_pop": 29800
+      },
+      {
+        "name": "Chincha Inca",
+        "country": "Peru",
+        "peak_year": 1530,
+        "peak_pop": 28200
+      },
+      {
+        "name": "Cajamarca",
+        "country": "Peru",
+        "peak_year": 1530,
+        "peak_pop": 27600
+      },
+      {
+        "name": "Cotapachi Cochabamba",
+        "country": "Bolivia",
+        "peak_year": 1530,
+        "peak_pop": 26800
+      },
+      {
+        "name": "Chucuito Inca",
+        "country": "Peru",
+        "peak_year": 1530,
+        "peak_pop": 25400
+      }
+    ],
+    "hgis_row_count": 0,
+    "archival_pdf_count": 19
+  },
+  "pre_columbian_southern_cone": {
+    "index": 4,
+    "key": "pre_columbian_southern_cone",
+    "folder": "1.pre_columbian/4.pre_columbian_southern_cone",
+    "itinerary_title": "Pre-Columbian Southern Cone",
+    "subtitle": "Atacama, Central Chile, Araucanía, Northwest Argentina, Pampas and Patagonia",
+    "domain": [
+      -10000,
+      1500
+    ],
+    "total_area_km2": 3770560.9,
+    "benchmark_years": [
+      -10000,
+      -9000,
+      -8000,
+      -7000,
+      -6000,
+      -5000,
+      -4000,
+      -3000,
+      -2000,
+      -1000,
+      0,
+      200,
+      400,
+      600,
+      800,
+      1000,
+      1100,
+      1200,
+      1300,
+      1400,
+      1500
+    ],
+    "domain_totals": {
+      "-10000": 24850,
+      "-9000": 38910,
+      "-8000": 57090,
+      "-7000": 82660,
+      "-6000": 116470,
+      "-5000": 162575,
+      "-4000": 221825,
+      "-3000": 299125,
+      "-2000": 409975,
+      "-1000": 570725,
+      "0": 806750,
+      "200": 920675,
+      "400": 1042775,
+      "600": 1173050,
+      "800": 1319675,
+      "1000": 1475325,
+      "1100": 1554850,
+      "1200": 1626200,
+      "1300": 1697550,
+      "1400": 1759875,
+      "1500": 1805000
+    },
+    "subregion_count": 7,
+    "subregions_compact": [
+      {
+        "id": "sc_chile_central_araucania",
+        "name": "Central Chile & Araucanía (Picunche, Mapuche & Huilliche)",
+        "area_km2": 313988.2,
+        "pop_start": 7600,
+        "pop_end": 760000
+      },
+      {
+        "id": "sc_nw_andes_sierras_cuyo",
+        "name": "Northwestern Andes, Sierras Pampeanas & Cuyo (Diaguita, Comechingón & Huarpe)",
+        "area_km2": 551253.1,
+        "pop_start": 3900,
+        "pop_end": 390000
+      },
+      {
+        "id": "sc_gran_chaco_pilcomayo",
+        "name": "Gran Chaco & Pilcomayo–Bermejo Basins (Guaycurú, Wichí & Tonocoté)",
+        "area_km2": 720843.3,
+        "pop_start": 2200,
+        "pop_end": 220000
+      },
+      {
+        "id": "sc_parana_uruguay_charrua",
+        "name": "Paraná–Uruguay Littoral & Banda Oriental (Guaraní, Chaná & Charrúa)",
+        "area_km2": 462467.1,
+        "pop_start": 1900,
+        "pop_end": 190000
+      },
+      {
+        "id": "sc_pampas_salado_colorado",
+        "name": "Humid & Dry Pampas (Querandí & Het)",
+        "area_km2": 546466.7,
+        "pop_start": 5750,
+        "pop_end": 115000
+      },
+      {
+        "id": "sc_atacama_norte_grande",
+        "name": "Atacama & Norte Chico Oases (Atacameño, Changos & Diaguita)",
+        "area_km2": 190246.0,
+        "pop_start": 750,
+        "pop_end": 75000
+      },
+      {
+        "id": "sc_patagonia_tierra_del_fuego",
+        "name": "Patagonia, Magallanes & Tierra del Fuego (Tehuelche, Selk'nam & Yaghan)",
+        "area_km2": 985296.5,
+        "pop_start": 2750,
+        "pop_end": 55000
+      }
+    ],
+    "settlement_count": 1759,
+    "countries": [
+      "Argentina",
+      "Bolivia",
+      "Chile",
+      "Peru",
+      "Uruguay"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 1.03,
+    "top_10_settlements": [
+      {
+        "name": "Imperial Carahue",
+        "country": "Chile",
+        "peak_year": 1450,
+        "peak_pop": 16400
+      },
+      {
+        "name": "Purén-Lumaco",
+        "country": "Chile",
+        "peak_year": 1450,
+        "peak_pop": 14200
+      },
+      {
+        "name": "Valdivia Calle-Calle",
+        "country": "Chile",
+        "peak_year": 1450,
+        "peak_pop": 11450
+      },
+      {
+        "name": "Villarrica Mallolafquén",
+        "country": "Chile",
+        "peak_year": 1450,
+        "peak_pop": 10200
+      },
+      {
+        "name": "Penco Bío-Bío",
+        "country": "Chile",
+        "peak_year": 1450,
+        "peak_pop": 9860
+      },
+      {
+        "name": "Osorno Rahue",
+        "country": "Chile",
+        "peak_year": 1450,
+        "peak_pop": 8920
+      },
+      {
+        "name": "Mapocho Picunche",
+        "country": "Chile",
+        "peak_year": 1450,
+        "peak_pop": 8420
+      },
+      {
+        "name": "Quilmes",
+        "country": "Argentina",
+        "peak_year": 1450,
+        "peak_pop": 7860
+      },
+      {
+        "name": "Quillota Picunche",
+        "country": "Chile",
+        "peak_year": 1450,
+        "peak_pop": 6840
+      },
+      {
+        "name": "Suquía Comechingón",
+        "country": "Argentina",
+        "peak_year": 1450,
+        "peak_pop": 6480
+      }
+    ],
+    "hgis_row_count": 0,
+    "archival_pdf_count": 19
+  },
+  "spanish_conquest_andes_collapse": {
+    "index": 5,
+    "key": "spanish_conquest_andes_collapse",
+    "folder": "2.colonial/1.spanish_conquest_andes_collapse",
+    "itinerary_title": "Spanish Conquest and Demographic Collapse in the Andes",
+    "subtitle": "Epidemic Depopulation, Encomienda Tribute and Colonial Reducciones, 1525-1650",
+    "domain": [
+      1525,
+      1650
+    ],
+    "total_area_km2": 4011774.7,
+    "benchmark_years": [
+      1525,
+      1550,
+      1570,
+      1600,
+      1625,
+      1650
+    ],
+    "domain_totals": {
+      "1525": 12050000,
+      "1550": 6670000,
+      "1570": 4240000,
+      "1600": 3010000,
+      "1625": 2615000,
+      "1650": 2595000
+    },
+    "subregion_count": 6,
+    "subregions_compact": [
+      {
+        "id": "conq_nuevo_reino_granada",
+        "name": "Nuevo Reino de Granada (Santafé, Tunja & Caribbean Coast)",
+        "area_km2": 1079716.4,
+        "pop_start": 2450000,
+        "pop_end": 560000
+      },
+      {
+        "id": "conq_audiencia_quito_popayan",
+        "name": "Audiencia de Quito & Gobernación de Popayán",
+        "area_km2": 683161.3,
+        "pop_start": 1650000,
+        "pop_end": 410000
+      },
+      {
+        "id": "conq_peru_costa_lima_trujillo",
+        "name": "Perú Costa (Lima, Trujillo & Arequipa)",
+        "area_km2": 421851.6,
+        "pop_start": 2350000,
+        "pop_end": 270000
+      },
+      {
+        "id": "conq_peru_sierra_cusco_huamanga",
+        "name": "Perú Sierra (Cusco, Huamanga, Tarma & Puno)",
+        "area_km2": 606583.1,
+        "pop_start": 3100000,
+        "pop_end": 540000
+      },
+      {
+        "id": "conq_audiencia_charcas_potosi",
+        "name": "Audiencia de Charcas (La Paz, Potosí, Cochabamba & La Plata)",
+        "area_km2": 569771.7,
+        "pop_start": 1550000,
+        "pop_end": 465000
+      },
+      {
+        "id": "conq_gobernacion_chile",
+        "name": "Gobernación de Chile (Santiago, Concepción & Araucanía)",
+        "area_km2": 650690.7,
+        "pop_start": 950000,
+        "pop_end": 350000
+      }
+    ],
+    "settlement_count": 3859,
+    "countries": [
+      "Argentina",
+      "Bolivia",
+      "Chile",
+      "Colombia",
+      "Ecuador",
+      "Peru",
+      "Venezuela"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 0.47,
+    "top_10_settlements": [
+      {
+        "name": "Potosí",
+        "country": "Bolivia",
+        "peak_year": 1650,
+        "peak_pop": 160000
+      },
+      {
+        "name": "Cusco",
+        "country": "Peru",
+        "peak_year": 1534,
+        "peak_pop": 58000
+      },
+      {
+        "name": "Oruro",
+        "country": "Bolivia",
+        "peak_year": 1628,
+        "peak_pop": 36820
+      },
+      {
+        "name": "Lima",
+        "country": "Peru",
+        "peak_year": 1636,
+        "peak_pop": 34210
+      },
+      {
+        "name": "Quito",
+        "country": "Ecuador",
+        "peak_year": 1628,
+        "peak_pop": 24620
+      },
+      {
+        "name": "Jauja",
+        "country": "Peru",
+        "peak_year": 1534,
+        "peak_pop": 18420
+      },
+      {
+        "name": "Cajamarca",
+        "country": "Peru",
+        "peak_year": 1533,
+        "peak_pop": 16420
+      },
+      {
+        "name": "Chucuito",
+        "country": "Peru",
+        "peak_year": 1567,
+        "peak_pop": 16415
+      },
+      {
+        "name": "Chincha Alta",
+        "country": "Peru",
+        "peak_year": 1540,
+        "peak_pop": 14820
+      },
+      {
+        "name": "Arequipa",
+        "country": "Peru",
+        "peak_year": 1628,
+        "peak_pop": 14620
+      }
+    ],
+    "hgis_row_count": 49,
+    "archival_pdf_count": 19
+  },
+  "viceroyalty_peru_upper_peru": {
+    "index": 6,
+    "key": "viceroyalty_peru_upper_peru",
+    "folder": "2.colonial/2.viceroyalty_peru_upper_peru",
+    "itinerary_title": "Viceroyalty of Peru and Upper Peru",
+    "subtitle": "Lima, Cusco, Potosí Mita, Audiencia de Charcas and Bourbon Intendancies, 1542-1825",
+    "domain": [
+      1542,
+      1825
+    ],
+    "total_area_km2": 1926616.0,
+    "benchmark_years": [
+      1542,
+      1570,
+      1620,
+      1700,
+      1750,
+      1795,
+      1825
+    ],
+    "domain_totals": {
+      "1542": 4175000,
+      "1570": 2194000,
+      "1620": 1658000,
+      "1700": 1504000,
+      "1750": 1701000,
+      "1795": 1930122,
+      "1825": 2399000
+    },
+    "subregion_count": 11,
+    "subregions_compact": [
+      {
+        "id": "vp_intendencia_lima",
+        "name": "Intendencia de Lima",
+        "area_km2": 79258.7,
+        "pop_start": 290000,
+        "pop_end": 168000
+      },
+      {
+        "id": "vp_intendencia_trujillo",
+        "name": "Intendencia de Trujillo",
+        "area_km2": 176401.8,
+        "pop_start": 480000,
+        "pop_end": 265000
+      },
+      {
+        "id": "vp_intendencia_tarma",
+        "name": "Intendencia de Tarma",
+        "area_km2": 80106.6,
+        "pop_start": 420000,
+        "pop_end": 230000
+      },
+      {
+        "id": "vp_intendencia_huamanga_huancavelica",
+        "name": "Intendencias de Huamanga y Huancavelica",
+        "area_km2": 71958.4,
+        "pop_start": 340000,
+        "pop_end": 162000
+      },
+      {
+        "id": "vp_intendencia_cusco",
+        "name": "Intendencia del Cusco",
+        "area_km2": 70830.0,
+        "pop_start": 580000,
+        "pop_end": 248000
+      },
+      {
+        "id": "vp_intendencia_arequipa",
+        "name": "Intendencia de Arequipa",
+        "area_km2": 149998.1,
+        "pop_start": 360000,
+        "pop_end": 158000
+      },
+      {
+        "id": "vp_intendencia_puno",
+        "name": "Intendencia de Puno (Chucuito & Azángaro)",
+        "area_km2": 70907.4,
+        "pop_start": 320000,
+        "pop_end": 182000
+      },
+      {
+        "id": "vp_paititi_maynas_amazonia",
+        "name": "Paititi, Maynas & Eastern Amazonian Frontier",
+        "area_km2": 661969.6,
+        "pop_start": 185000,
+        "pop_end": 64000
+      },
+      {
+        "id": "vp_intendencia_la_paz",
+        "name": "Intendencia de La Paz (Alto Perú)",
+        "area_km2": 135150.6,
+        "pop_start": 420000,
+        "pop_end": 320000
+      },
+      {
+        "id": "vp_intendencia_cochabamba",
+        "name": "Intendencia de Cochabamba (Alto Perú)",
+        "area_km2": 39267.3,
+        "pop_start": 260000,
+        "pop_end": 225000
+      },
+      {
+        "id": "vp_intendencia_charcas_potosi",
+        "name": "Intendencias de La Plata (Charcas) y Potosí",
+        "area_km2": 390767.7,
+        "pop_start": 520000,
+        "pop_end": 377000
+      }
+    ],
+    "settlement_count": 2496,
+    "countries": [
+      "Argentina",
+      "Bolivia",
+      "Chile",
+      "Colombia",
+      "Ecuador",
+      "Peru"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 0.73,
+    "top_10_settlements": [
+      {
+        "name": "Potosí",
+        "country": "Bolivia",
+        "peak_year": 1650,
+        "peak_pop": 160000
+      },
+      {
+        "name": "Lima",
+        "country": "Peru",
+        "peak_year": 1812,
+        "peak_pop": 63809
+      },
+      {
+        "name": "Oruro",
+        "country": "Bolivia",
+        "peak_year": 1628,
+        "peak_pop": 36820
+      },
+      {
+        "name": "Cusco",
+        "country": "Peru",
+        "peak_year": 1690,
+        "peak_pop": 34200
+      },
+      {
+        "name": "La Paz",
+        "country": "Bolivia",
+        "peak_year": 1825,
+        "peak_pop": 32000
+      },
+      {
+        "name": "Cochabamba",
+        "country": "Bolivia",
+        "peak_year": 1825,
+        "peak_pop": 30000
+      },
+      {
+        "name": "Arequipa",
+        "country": "Peru",
+        "peak_year": 1812,
+        "peak_pop": 26400
+      },
+      {
+        "name": "Ayacucho",
+        "country": "Peru",
+        "peak_year": 1791,
+        "peak_pop": 25870
+      },
+      {
+        "name": "San Miguel Piura",
+        "country": "Peru",
+        "peak_year": 1542,
+        "peak_pop": 25174
+      },
+      {
+        "name": "Todos Santos de Chota",
+        "country": "Peru",
+        "peak_year": 1542,
+        "peak_pop": 22575
+      }
+    ],
+    "hgis_row_count": 264,
+    "archival_pdf_count": 19
+  },
+  "viceroyalty_new_granada": {
+    "index": 7,
+    "key": "viceroyalty_new_granada",
+    "folder": "2.colonial/3.viceroyalty_new_granada",
+    "itinerary_title": "Viceroyalty of New Granada",
+    "subtitle": "Santa Fe, Quito, Popayán, Cartagena and Captaincy General of Venezuela, 1538-1830",
+    "domain": [
+      1538,
+      1830
+    ],
+    "total_area_km2": 2710090.9,
+    "benchmark_years": [
+      1538,
+      1600,
+      1650,
+      1700,
+      1778,
+      1810,
+      1830
+    ],
+    "domain_totals": {
+      "1538": 4480000,
+      "1600": 1370000,
+      "1650": 1268000,
+      "1700": 1406000,
+      "1778": 1763000,
+      "1810": 2418000,
+      "1830": 2794000
+    },
+    "subregion_count": 8,
+    "subregions_compact": [
+      {
+        "id": "vng_santafe_tunja_highlands",
+        "name": "Santafé, Tunja, Pamplona, Mariquita & Neiva",
+        "area_km2": 156314.0,
+        "pop_start": 1150000,
+        "pop_end": 690000
+      },
+      {
+        "id": "vng_cartagena_santa_marta",
+        "name": "Cartagena, Santa Marta & Riohacha",
+        "area_km2": 158283.7,
+        "pop_start": 580000,
+        "pop_end": 290000
+      },
+      {
+        "id": "vng_antioquia_popayan_choco",
+        "name": "Antioquia, Popayán & Chocó",
+        "area_km2": 231440.3,
+        "pop_start": 620000,
+        "pop_end": 345000
+      },
+      {
+        "id": "vng_llanos_caguan",
+        "name": "Los Llanos de Casanare & Caguán Missions",
+        "area_km2": 660351.9,
+        "pop_start": 240000,
+        "pop_end": 54000
+      },
+      {
+        "id": "vng_audiencia_quito_sierra",
+        "name": "Real Audiencia de Quito (Sierra, Jaén, Quijos & Maynas)",
+        "area_km2": 482585.2,
+        "pop_start": 950000,
+        "pop_end": 485000
+      },
+      {
+        "id": "vng_guayaquil_esmeraldas",
+        "name": "Gobernación de Guayaquil & Esmeraldas",
+        "area_km2": 74754.6,
+        "pop_start": 220000,
+        "pop_end": 95000
+      },
+      {
+        "id": "vng_capitania_caracas_maracaibo",
+        "name": "Provincia de Caracas (Venezuela) & Maracaibo",
+        "area_km2": 370168.6,
+        "pop_start": 460000,
+        "pop_end": 620000
+      },
+      {
+        "id": "vng_cumana_guayana_margarita",
+        "name": "Cumaná (Nueva Andalucía), Guayana & Margarita",
+        "area_km2": 576192.6,
+        "pop_start": 260000,
+        "pop_end": 215000
+      }
+    ],
+    "settlement_count": 2289,
+    "countries": [
+      "Colombia",
+      "Ecuador",
+      "Peru",
+      "Venezuela"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 0.79,
+    "top_10_settlements": [
+      {
+        "name": "Caracas",
+        "country": "Venezuela",
+        "peak_year": 1800,
+        "peak_pop": 40000
+      },
+      {
+        "name": "Quito",
+        "country": "Ecuador",
+        "peak_year": 1825,
+        "peak_pop": 32000
+      },
+      {
+        "name": "Bogotá",
+        "country": "Colombia",
+        "peak_year": 1825,
+        "peak_pop": 31400
+      },
+      {
+        "name": "Azogues",
+        "country": "Ecuador",
+        "peak_year": 1538,
+        "peak_pop": 28828
+      },
+      {
+        "name": "Todos Santos de Chota",
+        "country": "Peru",
+        "peak_year": 1538,
+        "peak_pop": 25289
+      },
+      {
+        "name": "Envigado",
+        "country": "Colombia",
+        "peak_year": 1538,
+        "peak_pop": 24891
+      },
+      {
+        "name": "Maracaibo",
+        "country": "Venezuela",
+        "peak_year": 1800,
+        "peak_pop": 22000
+      },
+      {
+        "name": "Cuenca",
+        "country": "Ecuador",
+        "peak_year": 1825,
+        "peak_pop": 20400
+      },
+      {
+        "name": "Gualaceo",
+        "country": "Ecuador",
+        "peak_year": 1538,
+        "peak_pop": 20291
+      },
+      {
+        "name": "Baños",
+        "country": "Ecuador",
+        "peak_year": 1538,
+        "peak_pop": 19354
+      }
+    ],
+    "hgis_row_count": 210,
+    "archival_pdf_count": 19
+  },
+  "chile_rio_plata_banda_oriental": {
+    "index": 8,
+    "key": "chile_rio_plata_banda_oriental",
+    "folder": "2.colonial/4.chile_rio_plata_banda_oriental",
+    "itinerary_title": "Chile, the Río de la Plata and the Banda Oriental",
+    "subtitle": "Captaincy General of Chile, Viceroyalty of the Río de la Plata and Banda Oriental",
+    "domain": [
+      1536,
+      1830
+    ],
+    "total_area_km2": 3574521.5,
+    "benchmark_years": [
+      1536,
+      1600,
+      1650,
+      1700,
+      1778,
+      1813,
+      1830
+    ],
+    "domain_totals": {
+      "1536": 1655000,
+      "1600": 993000,
+      "1650": 819000,
+      "1700": 791000,
+      "1778": 875159,
+      "1813": 1376000,
+      "1830": 1767000
+    },
+    "subregion_count": 8,
+    "subregions_compact": [
+      {
+        "id": "crp_obispado_santiago",
+        "name": "Obispado de Santiago (Central & Northern Chile)",
+        "area_km2": 210582.4,
+        "pop_start": 260000,
+        "pop_end": 585000
+      },
+      {
+        "id": "crp_obispado_concepcion_chiloe",
+        "name": "Obispado de Concepción, Araucanía & Chiloé",
+        "area_km2": 433383.5,
+        "pop_start": 590000,
+        "pop_end": 375000
+      },
+      {
+        "id": "crp_corregimiento_cuyo",
+        "name": "Corregimiento de Cuyo (Mendoza, San Juan & San Luis)",
+        "area_km2": 200910.0,
+        "pop_start": 65000,
+        "pop_end": 68000
+      },
+      {
+        "id": "crp_intendencia_buenos_aires",
+        "name": "Intendencia de Buenos Aires (Río de la Plata & Litoral)",
+        "area_km2": 247571.0,
+        "pop_start": 75000,
+        "pop_end": 240000
+      },
+      {
+        "id": "crp_banda_oriental_misiones",
+        "name": "Banda Oriental del Uruguay & Misiones",
+        "area_km2": 267324.0,
+        "pop_start": 85000,
+        "pop_end": 82000
+      },
+      {
+        "id": "crp_gobernacion_tucuman",
+        "name": "Gobernación del Tucumán (Córdoba, Salta, Jujuy & Interior)",
+        "area_km2": 502592.0,
+        "pop_start": 285000,
+        "pop_end": 295000
+      },
+      {
+        "id": "crp_gran_chaco_frontier",
+        "name": "Gran Chaco Indigenous Frontier",
+        "area_km2": 424389.1,
+        "pop_start": 185000,
+        "pop_end": 76000
+      },
+      {
+        "id": "crp_patagonia_pampas_frontier",
+        "name": "Patagonia & Southern Pampas Indigenous Frontier",
+        "area_km2": 1287769.5,
+        "pop_start": 110000,
+        "pop_end": 46000
+      }
+    ],
+    "settlement_count": 1131,
+    "countries": [
+      "Argentina",
+      "Bolivia",
+      "Chile",
+      "Uruguay"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 1.34,
+    "top_10_settlements": [
+      {
+        "name": "Buenos Aires",
+        "country": "Argentina",
+        "peak_year": 1822,
+        "peak_pop": 55416
+      },
+      {
+        "name": "Santiago",
+        "country": "Chile",
+        "peak_year": 1830,
+        "peak_pop": 54000
+      },
+      {
+        "name": "La Isla",
+        "country": "Chile",
+        "peak_year": 1830,
+        "peak_pop": 23884
+      },
+      {
+        "name": "Valparaíso",
+        "country": "Chile",
+        "peak_year": 1830,
+        "peak_pop": 18000
+      },
+      {
+        "name": "Pilar Fuerte de los Ranchos",
+        "country": "Argentina",
+        "peak_year": 1830,
+        "peak_pop": 17142
+      },
+      {
+        "name": "Rauquen",
+        "country": "Chile",
+        "peak_year": 1830,
+        "peak_pop": 15521
+      },
+      {
+        "name": "Montevideo",
+        "country": "Uruguay",
+        "peak_year": 1829,
+        "peak_pop": 14000
+      },
+      {
+        "name": "Córdoba",
+        "country": "Argentina",
+        "peak_year": 1822,
+        "peak_pop": 11500
+      },
+      {
+        "name": "Santa Ana",
+        "country": "Chile",
+        "peak_year": 1830,
+        "peak_pop": 9909
+      },
+      {
+        "name": "Mendoza",
+        "country": "Argentina",
+        "peak_year": 1812,
+        "peak_pop": 9640
+      }
+    ],
+    "hgis_row_count": 84,
+    "archival_pdf_count": 19
+  },
+  "colombia_after_independence": {
+    "index": 9,
+    "key": "colombia_after_independence",
+    "folder": "3.post_independence/1.colombia_after_independence",
+    "itinerary_title": "Colombia after Independence",
+    "subtitle": "Gran Colombia to Departmental Censuses across the Andes, Caribbean and Llanos",
+    "domain": [
+      1819,
+      2026
+    ],
+    "total_area_km2": 1183273.2,
+    "benchmark_years": [
+      1835,
+      1851,
+      1870,
+      1912,
+      1938,
+      1950,
+      1964,
+      1973,
+      1985,
+      1993,
+      2005,
+      2018,
+      2024
+    ],
+    "domain_totals": {
+      "1835": 1687110,
+      "1851": 2243729,
+      "1870": 2951324,
+      "1912": 6562961,
+      "1938": 11082920,
+      "1950": 14373701,
+      "1964": 17484648,
+      "1973": 22915229,
+      "1985": 30062198,
+      "1993": 37664711,
+      "2005": 41927699,
+      "2018": 48258494,
+      "2024": 52695952
+    },
+    "subregion_count": 33,
+    "subregions_compact": [
+      {
+        "id": "col_amazonas",
+        "name": "Amazonas",
+        "area_km2": 111990.9,
+        "pop_start": 2241,
+        "pop_end": 86318
+      },
+      {
+        "id": "col_antioquia",
+        "name": "Antioquia",
+        "area_km2": 55658.6,
+        "pop_start": 228280,
+        "pop_end": 6903721
+      },
+      {
+        "id": "col_arauca",
+        "name": "Arauca",
+        "area_km2": 28322.0,
+        "pop_start": 5049,
+        "pop_end": 317398
+      },
+      {
+        "id": "col_archipielago_de_san_andres_providencia_y_santa_catalina",
+        "name": "Archipiélago de San Andrés, Providencia y Santa Catalina",
+        "area_km2": 669.5,
+        "pop_start": 2010,
+        "pop_end": 62249
+      },
+      {
+        "id": "col_atlantico",
+        "name": "Atlántico",
+        "area_km2": 4641.3,
+        "pop_start": 82958,
+        "pop_end": 2827124
+      },
+      {
+        "id": "col_bogota_capital_district",
+        "name": "Bogota Capital District",
+        "area_km2": 3596.2,
+        "pop_start": 237754,
+        "pop_end": 7929539
+      },
+      {
+        "id": "col_bolivar",
+        "name": "Bolívar",
+        "area_km2": 24788.4,
+        "pop_start": 72339,
+        "pop_end": 2264523
+      },
+      {
+        "id": "col_boyaca",
+        "name": "Boyacá",
+        "area_km2": 25457.3,
+        "pop_start": 67891,
+        "pop_end": 1311983
+      },
+      {
+        "id": "col_caldas",
+        "name": "Caldas",
+        "area_km2": 8206.6,
+        "pop_start": 49556,
+        "pop_end": 1046110
+      },
+      {
+        "id": "col_caqueta",
+        "name": "Caquetá",
+        "area_km2": 84390.0,
+        "pop_start": 14844,
+        "pop_end": 428162
+      },
+      {
+        "id": "col_casanare",
+        "name": "Casanare",
+        "area_km2": 43430.6,
+        "pop_start": 8276,
+        "pop_end": 475144
+      },
+      {
+        "id": "col_cauca",
+        "name": "Cauca",
+        "area_km2": 26250.7,
+        "pop_start": 48138,
+        "pop_end": 1574506
+      },
+      {
+        "id": "col_cesar",
+        "name": "Cesar",
+        "area_km2": 20578.7,
+        "pop_start": 39252,
+        "pop_end": 1395486
+      },
+      {
+        "id": "col_choco",
+        "name": "Chocó",
+        "area_km2": 53013.3,
+        "pop_start": 17598,
+        "pop_end": 605478
+      },
+      {
+        "id": "col_cundinamarca",
+        "name": "Cundinamarca",
+        "area_km2": 25154.8,
+        "pop_start": 84906,
+        "pop_end": 3553293
+      },
+      {
+        "id": "col_cordoba",
+        "name": "Córdoba",
+        "area_km2": 26594.7,
+        "pop_start": 56864,
+        "pop_end": 1914778
+      },
+      {
+        "id": "col_guainia",
+        "name": "Guainía",
+        "area_km2": 77101.4,
+        "pop_start": 693,
+        "pop_end": 57934
+      },
+      {
+        "id": "col_guaviare",
+        "name": "Guaviare",
+        "area_km2": 60154.0,
+        "pop_start": 2642,
+        "pop_end": 100497
+      },
+      {
+        "id": "col_huila",
+        "name": "Huila",
+        "area_km2": 23244.8,
+        "pop_start": 38932,
+        "pop_end": 1192273
+      },
+      {
+        "id": "col_la_guajira",
+        "name": "La Guajira",
+        "area_km2": 24153.6,
+        "pop_start": 16836,
+        "pop_end": 1057252
+      },
+      {
+        "id": "col_magdalena",
+        "name": "Magdalena",
+        "area_km2": 26199.6,
+        "pop_start": 50000,
+        "pop_end": 1513782
+      },
+      {
+        "id": "col_meta",
+        "name": "Meta",
+        "area_km2": 81431.4,
+        "pop_start": 26604,
+        "pop_end": 1145766
+      },
+      {
+        "id": "col_narino",
+        "name": "Nariño",
+        "area_km2": 34846.3,
+        "pop_start": 60901,
+        "pop_end": 1709890
+      },
+      {
+        "id": "col_norte_de_santander",
+        "name": "Norte de Santander",
+        "area_km2": 26864.6,
+        "pop_start": 51266,
+        "pop_end": 1709570
+      },
+      {
+        "id": "col_putumayo",
+        "name": "Putumayo",
+        "area_km2": 32712.1,
+        "pop_start": 9777,
+        "pop_end": 388716
+      },
+      {
+        "id": "col_quindio",
+        "name": "Quindío",
+        "area_km2": 3424.4,
+        "pop_start": 22011,
+        "pop_end": 566048
+      },
+      {
+        "id": "col_risaralda",
+        "name": "Risaralda",
+        "area_km2": 5730.2,
+        "pop_start": 36640,
+        "pop_end": 973879
+      },
+      {
+        "id": "col_santander",
+        "name": "Santander",
+        "area_km2": 26949.4,
+        "pop_start": 84820,
+        "pop_end": 2376736
+      },
+      {
+        "id": "col_sucre",
+        "name": "Sucre",
+        "area_km2": 14415.7,
+        "pop_start": 31520,
+        "pop_end": 1006044
+      },
+      {
+        "id": "col_tolima",
+        "name": "Tolima",
+        "area_km2": 19871.6,
+        "pop_start": 64102,
+        "pop_end": 1380948
+      },
+      {
+        "id": "col_valle_del_cauca",
+        "name": "Valle del Cauca",
+        "area_km2": 24074.8,
+        "pop_start": 169891,
+        "pop_end": 4647367
+      },
+      {
+        "id": "col_vaupes",
+        "name": "Vaupés",
+        "area_km2": 62156.3,
+        "pop_start": 1469,
+        "pop_end": 47961
+      },
+      {
+        "id": "col_vichada",
+        "name": "Vichada",
+        "area_km2": 97199.3,
+        "pop_start": 1050,
+        "pop_end": 125477
+      }
+    ],
+    "settlement_count": 5018,
+    "countries": [
+      "Colombia"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 0.8,
+    "top_10_settlements": [
+      {
+        "name": "Bogotá (Metro)",
+        "country": "Colombia",
+        "peak_year": 2025,
+        "peak_pop": 9977865
+      },
+      {
+        "name": "Bogotá",
+        "country": "Colombia",
+        "peak_year": 2025,
+        "peak_pop": 7942867
+      },
+      {
+        "name": "Medellín (Metro)",
+        "country": "Colombia",
+        "peak_year": 2025,
+        "peak_pop": 4194012
+      },
+      {
+        "name": "Medellín",
+        "country": "Colombia",
+        "peak_year": 2025,
+        "peak_pop": 2528343
+      },
+      {
+        "name": "Barranquilla (Metro)",
+        "country": "Colombia",
+        "peak_year": 2025,
+        "peak_pop": 2287377
+      },
+      {
+        "name": "Santiago De Cali",
+        "country": "Colombia",
+        "peak_year": 2023,
+        "peak_pop": 2280485
+      },
+      {
+        "name": "Barranquilla",
+        "country": "Colombia",
+        "peak_year": 2025,
+        "peak_pop": 1279344
+      },
+      {
+        "name": "Cartagena De Indias",
+        "country": "Colombia",
+        "peak_year": 2025,
+        "peak_pop": 1011520
+      },
+      {
+        "name": "Soacha",
+        "country": "Colombia",
+        "peak_year": 2025,
+        "peak_pop": 870077
+      },
+      {
+        "name": "San José De Cúcuta",
+        "country": "Colombia",
+        "peak_year": 2025,
+        "peak_pop": 793211
+      }
+    ],
+    "hgis_row_count": 520,
+    "archival_pdf_count": 18
+  },
+  "venezuela_after_independence": {
+    "index": 10,
+    "key": "venezuela_after_independence",
+    "folder": "3.post_independence/2.venezuela_after_independence",
+    "itinerary_title": "Venezuela after Independence",
+    "subtitle": "Republican Censuses, Oil Urbanisation and Modern Emigration, 1830-2025",
+    "domain": [
+      1830,
+      2026
+    ],
+    "total_area_km2": 954575.0,
+    "benchmark_years": [
+      1873,
+      1881,
+      1891,
+      1920,
+      1926,
+      1936,
+      1941,
+      1950,
+      1961,
+      1971,
+      1981,
+      1990,
+      2001,
+      2011,
+      2019,
+      2024
+    ],
+    "domain_totals": {
+      "1873": 1732421,
+      "1881": 2005139,
+      "1891": 2221573,
+      "1920": 2479525,
+      "1926": 3064505,
+      "1936": 3364347,
+      "1941": 3901949,
+      "1950": 5101752,
+      "1961": 7623994,
+      "1971": 10864013,
+      "1981": 14709665,
+      "1990": 18105265,
+      "2001": 23054210,
+      "2011": 27227930,
+      "2019": 32219521,
+      "2024": 34140725
+    },
+    "subregion_count": 25,
+    "subregions_compact": [
+      {
+        "id": "ven_amazonas",
+        "name": "Amazonas",
+        "area_km2": 193241.5,
+        "pop_start": 528,
+        "pop_end": 223711
+      },
+      {
+        "id": "ven_anzoategui",
+        "name": "Anzoátegui",
+        "area_km2": 49118.7,
+        "pop_start": 101396,
+        "pop_end": 1869568
+      },
+      {
+        "id": "ven_apure",
+        "name": "Apure",
+        "area_km2": 74051.8,
+        "pop_start": 18635,
+        "pop_end": 679169
+      },
+      {
+        "id": "ven_aragua",
+        "name": "Aragua",
+        "area_km2": 8797.6,
+        "pop_start": 110828,
+        "pop_end": 1942779
+      },
+      {
+        "id": "ven_barinas",
+        "name": "Barinas",
+        "area_km2": 36472.3,
+        "pop_start": 59449,
+        "pop_end": 1022228
+      },
+      {
+        "id": "ven_bolivar",
+        "name": "Bolívar",
+        "area_km2": 248550.9,
+        "pop_start": 28287,
+        "pop_end": 2000840
+      },
+      {
+        "id": "ven_carabobo",
+        "name": "Carabobo",
+        "area_km2": 7438.3,
+        "pop_start": 113715,
+        "pop_end": 2651309
+      },
+      {
+        "id": "ven_cojedes",
+        "name": "Cojedes",
+        "area_km2": 15679.8,
+        "pop_start": 85678,
+        "pop_end": 400151
+      },
+      {
+        "id": "ven_delta_amacuro",
+        "name": "Delta Amacuro",
+        "area_km2": 41246.8,
+        "pop_start": 5766,
+        "pop_end": 229732
+      },
+      {
+        "id": "ven_dependencias_federales",
+        "name": "Dependencias Federales",
+        "area_km2": 505.9,
+        "pop_start": 100,
+        "pop_end": 2289
+      },
+      {
+        "id": "ven_distrito_capital",
+        "name": "Distrito Capital",
+        "area_km2": 928.8,
+        "pop_start": 72465,
+        "pop_end": 2096575
+      },
+      {
+        "id": "ven_falcon",
+        "name": "Falcón",
+        "area_km2": 30334.1,
+        "pop_start": 99920,
+        "pop_end": 1152267
+      },
+      {
+        "id": "ven_guarico",
+        "name": "Guárico",
+        "area_km2": 60427.0,
+        "pop_start": 173748,
+        "pop_end": 1029217
+      },
+      {
+        "id": "ven_la_guaira",
+        "name": "La Guaira",
+        "area_km2": 2026.2,
+        "pop_start": 11146,
+        "pop_end": 377515
+      },
+      {
+        "id": "ven_lara",
+        "name": "Lara",
+        "area_km2": 17916.4,
+        "pop_start": 143818,
+        "pop_end": 2173351
+      },
+      {
+        "id": "ven_miranda",
+        "name": "Miranda",
+        "area_km2": 9465.9,
+        "pop_start": 109917,
+        "pop_end": 3469835
+      },
+      {
+        "id": "ven_monagas",
+        "name": "Monagas",
+        "area_km2": 30248.1,
+        "pop_start": 47863,
+        "pop_end": 1074669
+      },
+      {
+        "id": "ven_merida",
+        "name": "Mérida",
+        "area_km2": 12483.9,
+        "pop_start": 67849,
+        "pop_end": 1126046
+      },
+      {
+        "id": "ven_nueva_esparta",
+        "name": "Nueva Esparta",
+        "area_km2": 1686.0,
+        "pop_start": 30983,
+        "pop_end": 698167
+      },
+      {
+        "id": "ven_portuguesa",
+        "name": "Portuguesa",
+        "area_km2": 18574.3,
+        "pop_start": 79934,
+        "pop_end": 1130697
+      },
+      {
+        "id": "ven_sucre",
+        "name": "Sucre",
+        "area_km2": 15793.7,
+        "pop_start": 62181,
+        "pop_end": 1168416
+      },
+      {
+        "id": "ven_trujillo",
+        "name": "Trujillo",
+        "area_km2": 10927.6,
+        "pop_start": 108672,
+        "pop_end": 931135
+      },
+      {
+        "id": "ven_tachira",
+        "name": "Táchira",
+        "area_km2": 13098.3,
+        "pop_start": 68619,
+        "pop_end": 1312312
+      },
+      {
+        "id": "ven_yaracuy",
+        "name": "Yaracuy",
+        "area_km2": 7351.8,
+        "pop_start": 71689,
+        "pop_end": 800595
+      },
+      {
+        "id": "ven_zulia",
+        "name": "Zulia",
+        "area_km2": 48209.6,
+        "pop_start": 59235,
+        "pop_end": 4578152
+      }
+    ],
+    "settlement_count": 2435,
+    "countries": [
+      "Venezuela"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 1.04,
+    "top_10_settlements": [
+      {
+        "name": "Caracas (Metro)",
+        "country": "Venezuela",
+        "peak_year": 1981,
+        "peak_pop": 3379540
+      },
+      {
+        "name": "Maracaibo",
+        "country": "Venezuela",
+        "peak_year": 2019,
+        "peak_pop": 2262600
+      },
+      {
+        "name": "Caracas",
+        "country": "Venezuela",
+        "peak_year": 2025,
+        "peak_pop": 2097856
+      },
+      {
+        "name": "Valencia",
+        "country": "Venezuela",
+        "peak_year": 2019,
+        "peak_pop": 1585500
+      },
+      {
+        "name": "Barquisimeto",
+        "country": "Venezuela",
+        "peak_year": 2019,
+        "peak_pop": 1089100
+      },
+      {
+        "name": "Ciudad Guayana",
+        "country": "Venezuela",
+        "peak_year": 2019,
+        "peak_pop": 893400
+      },
+      {
+        "name": "Maturín",
+        "country": "Venezuela",
+        "peak_year": 2011,
+        "peak_pop": 542259
+      },
+      {
+        "name": "El Jarillo",
+        "country": "Venezuela",
+        "peak_year": 2025,
+        "peak_pop": 465713
+      },
+      {
+        "name": "Maracay",
+        "country": "Venezuela",
+        "peak_year": 2019,
+        "peak_pop": 464700
+      },
+      {
+        "name": "Barcelona",
+        "country": "Venezuela",
+        "peak_year": 2019,
+        "peak_pop": 454200
+      }
+    ],
+    "hgis_row_count": 388,
+    "archival_pdf_count": 18
+  },
+  "ecuador_after_independence": {
+    "index": 11,
+    "key": "ecuador_after_independence",
+    "folder": "3.post_independence/3.ecuador_after_independence",
+    "itinerary_title": "Ecuador after Independence",
+    "subtitle": "Sierra, Costa, Oriente and Galápagos Provincial Censuses, 1830-2025",
+    "domain": [
+      1830,
+      2026
+    ],
+    "total_area_km2": 272872.4,
+    "benchmark_years": [
+      1889,
+      1909,
+      1933,
+      1950,
+      1962,
+      1974,
+      1982,
+      1990,
+      2001,
+      2010,
+      2022
+    ],
+    "domain_totals": {
+      "1889": 1271862,
+      "1909": 1693447,
+      "1933": 2847931,
+      "1950": 3483113,
+      "1962": 5054016,
+      "1974": 6521709,
+      "1982": 8679476,
+      "1990": 9697979,
+      "2001": 12156608,
+      "2010": 14483499,
+      "2022": 16938986
+    },
+    "subregion_count": 24,
+    "subregions_compact": [
+      {
+        "id": "ecu_azuay",
+        "name": "Azuay",
+        "area_km2": 8659.3,
+        "pop_start": 104369,
+        "pop_end": 801609
+      },
+      {
+        "id": "ecu_bolivar",
+        "name": "Bolívar",
+        "area_km2": 5407.0,
+        "pop_start": 31327,
+        "pop_end": 199078
+      },
+      {
+        "id": "ecu_carchi",
+        "name": "Carchi",
+        "area_km2": 5323.1,
+        "pop_start": 29383,
+        "pop_end": 172828
+      },
+      {
+        "id": "ecu_canar",
+        "name": "Cañar",
+        "area_km2": 5060.8,
+        "pop_start": 43265,
+        "pop_end": 227578
+      },
+      {
+        "id": "ecu_chimborazo",
+        "name": "Chimborazo",
+        "area_km2": 6092.4,
+        "pop_start": 90782,
+        "pop_end": 471933
+      },
+      {
+        "id": "ecu_cotopaxi",
+        "name": "Cotopaxi",
+        "area_km2": 6095.6,
+        "pop_start": 80028,
+        "pop_end": 470210
+      },
+      {
+        "id": "ecu_el_oro",
+        "name": "El Oro",
+        "area_km2": 8226.9,
+        "pop_start": 21606,
+        "pop_end": 714592
+      },
+      {
+        "id": "ecu_esmeraldas",
+        "name": "Esmeraldas",
+        "area_km2": 16656.0,
+        "pop_start": 11145,
+        "pop_end": 553900
+      },
+      {
+        "id": "ecu_galapagos",
+        "name": "Galápagos",
+        "area_km2": 8242.3,
+        "pop_start": 3452,
+        "pop_end": 28583
+      },
+      {
+        "id": "ecu_guayas",
+        "name": "Guayas",
+        "area_km2": 15272.2,
+        "pop_start": 95640,
+        "pop_end": 4391923
+      },
+      {
+        "id": "ecu_imbabura",
+        "name": "Imbabura",
+        "area_km2": 5752.7,
+        "pop_start": 56476,
+        "pop_end": 469879
+      },
+      {
+        "id": "ecu_loja",
+        "name": "Loja",
+        "area_km2": 10104.3,
+        "pop_start": 60880,
+        "pop_end": 485421
+      },
+      {
+        "id": "ecu_los_rios",
+        "name": "Los Ríos",
+        "area_km2": 6866.8,
+        "pop_start": 32031,
+        "pop_end": 898652
+      },
+      {
+        "id": "ecu_manabi",
+        "name": "Manabi",
+        "area_km2": 18715.8,
+        "pop_start": 64284,
+        "pop_end": 1592840
+      },
+      {
+        "id": "ecu_morona_santiago",
+        "name": "Morona Santiago",
+        "area_km2": 24788.1,
+        "pop_start": 33659,
+        "pop_end": 192508
+      },
+      {
+        "id": "ecu_napo",
+        "name": "Napo",
+        "area_km2": 14337.9,
+        "pop_start": 19349,
+        "pop_end": 131675
+      },
+      {
+        "id": "ecu_orellana",
+        "name": "Orellana",
+        "area_km2": 20346.9,
+        "pop_start": 17198,
+        "pop_end": 182166
+      },
+      {
+        "id": "ecu_pastaza",
+        "name": "Pastaza",
+        "area_km2": 27290.9,
+        "pop_start": 14898,
+        "pop_end": 111915
+      },
+      {
+        "id": "ecu_pichincha",
+        "name": "Pichincha",
+        "area_km2": 8758.0,
+        "pop_start": 187844,
+        "pop_end": 3089473
+      },
+      {
+        "id": "ecu_santa_elena",
+        "name": "Santa Elena",
+        "area_km2": 5577.1,
+        "pop_start": 59808,
+        "pop_end": 385735
+      },
+      {
+        "id": "ecu_santo_domingo_de_los_tsachilas",
+        "name": "Santo Domingo de los Tsáchilas",
+        "area_km2": 6010.3,
+        "pop_start": 84299,
+        "pop_end": 492969
+      },
+      {
+        "id": "ecu_sucumbios",
+        "name": "Sucumbios",
+        "area_km2": 21379.7,
+        "pop_start": 27213,
+        "pop_end": 199014
+      },
+      {
+        "id": "ecu_tungurahua",
+        "name": "Tungurahua",
+        "area_km2": 4978.7,
+        "pop_start": 79586,
+        "pop_end": 563532
+      },
+      {
+        "id": "ecu_zamora_chinchipe",
+        "name": "Zamora Chinchipe",
+        "area_km2": 12929.5,
+        "pop_start": 23340,
+        "pop_end": 110973
+      }
+    ],
+    "settlement_count": 1449,
+    "countries": [
+      "Ecuador"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 1.47,
+    "top_10_settlements": [
+      {
+        "name": "Guayaquil (Metro)",
+        "country": "Ecuador",
+        "peak_year": 2025,
+        "peak_pop": 3671185
+      },
+      {
+        "name": "Guayaquil",
+        "country": "Ecuador",
+        "peak_year": 2025,
+        "peak_pop": 2982756
+      },
+      {
+        "name": "Distrito Metropolitano De Quito",
+        "country": "Ecuador",
+        "peak_year": 2025,
+        "peak_pop": 2856667
+      },
+      {
+        "name": "Quito (Metro)",
+        "country": "Ecuador",
+        "peak_year": 2022,
+        "peak_pop": 1980012
+      },
+      {
+        "name": "Quito",
+        "country": "Ecuador",
+        "peak_year": 2022,
+        "peak_pop": 1763275
+      },
+      {
+        "name": "Cuenca",
+        "country": "Ecuador",
+        "peak_year": 2025,
+        "peak_pop": 624053
+      },
+      {
+        "name": "Santo Domingo",
+        "country": "Ecuador",
+        "peak_year": 2025,
+        "peak_pop": 471217
+      },
+      {
+        "name": "Ambato",
+        "country": "Ecuador",
+        "peak_year": 2025,
+        "peak_pop": 383053
+      },
+      {
+        "name": "Portoviejo",
+        "country": "Ecuador",
+        "peak_year": 2025,
+        "peak_pop": 345349
+      },
+      {
+        "name": "Santo Domingo de los Colorados",
+        "country": "Ecuador",
+        "peak_year": 2022,
+        "peak_pop": 334826
+      }
+    ],
+    "hgis_row_count": 340,
+    "archival_pdf_count": 18
+  },
+  "peru_after_independence": {
+    "index": 12,
+    "key": "peru_after_independence",
+    "folder": "3.post_independence/4.peru_after_independence",
+    "itinerary_title": "Peru after Independence",
+    "subtitle": "Coastal Migration, Lima Primacy and Departmental Censuses, 1821-2025",
+    "domain": [
+      1821,
+      2026
+    ],
+    "total_area_km2": 1332701.0,
+    "benchmark_years": [
+      1876,
+      1907,
+      1940,
+      1961,
+      1972,
+      1981,
+      1993,
+      2007,
+      2017,
+      2025
+    ],
+    "domain_totals": {
+      "1876": 2699106,
+      "1907": 4686426,
+      "1940": 7181683,
+      "1961": 10602283,
+      "1972": 13813779,
+      "1981": 17762231,
+      "1993": 22048356,
+      "2007": 27412157,
+      "2017": 31237385,
+      "2025": 34157732
+    },
+    "subregion_count": 26,
+    "subregions_compact": [
+      {
+        "id": "per_amazonas",
+        "name": "Amazonas",
+        "area_km2": 42501.9,
+        "pop_start": 34245,
+        "pop_end": 467688
+      },
+      {
+        "id": "per_ancash",
+        "name": "Ancash",
+        "area_km2": 36247.6,
+        "pop_start": 284091,
+        "pop_end": 1205923
+      },
+      {
+        "id": "per_apurimac",
+        "name": "Apurímac",
+        "area_km2": 24318.7,
+        "pop_start": 119246,
+        "pop_end": 467513
+      },
+      {
+        "id": "per_arequipa",
+        "name": "Arequipa",
+        "area_km2": 62428.9,
+        "pop_start": 160282,
+        "pop_end": 1814554
+      },
+      {
+        "id": "per_ayacucho",
+        "name": "Ayacucho",
+        "area_km2": 41860.5,
+        "pop_start": 142205,
+        "pop_end": 709026
+      },
+      {
+        "id": "per_cajamarca",
+        "name": "Cajamarca",
+        "area_km2": 32852.3,
+        "pop_start": 213391,
+        "pop_end": 1490732
+      },
+      {
+        "id": "per_cusco",
+        "name": "Cusco",
+        "area_km2": 69890.8,
+        "pop_start": 238445,
+        "pop_end": 1379167
+      },
+      {
+        "id": "per_el_callao",
+        "name": "El Callao",
+        "area_km2": 755.8,
+        "pop_start": 34492,
+        "pop_end": 1093495
+      },
+      {
+        "id": "per_huancavelica",
+        "name": "Huancavelica",
+        "area_km2": 24342.6,
+        "pop_start": 104155,
+        "pop_end": 372158
+      },
+      {
+        "id": "per_huanuco",
+        "name": "Huánuco",
+        "area_km2": 37696.5,
+        "pop_start": 78856,
+        "pop_end": 807393
+      },
+      {
+        "id": "per_ica",
+        "name": "Ica",
+        "area_km2": 24794.7,
+        "pop_start": 60111,
+        "pop_end": 1033084
+      },
+      {
+        "id": "per_junin",
+        "name": "Junín",
+        "area_km2": 43568.2,
+        "pop_start": 209871,
+        "pop_end": 1422780
+      },
+      {
+        "id": "per_la_libertad",
+        "name": "La Libertad",
+        "area_km2": 30952.0,
+        "pop_start": 147541,
+        "pop_end": 2056445
+      },
+      {
+        "id": "per_lambayeque",
+        "name": "Lambayeque",
+        "area_km2": 17406.9,
+        "pop_start": 85984,
+        "pop_end": 1404643
+      },
+      {
+        "id": "per_lima",
+        "name": "Lima",
+        "area_km2": 34040.7,
+        "pop_start": 99846,
+        "pop_end": 1014908
+      },
+      {
+        "id": "per_loreto",
+        "name": "Loreto",
+        "area_km2": 382934.0,
+        "pop_start": 61125,
+        "pop_end": 1032771
+      },
+      {
+        "id": "per_madre_de_dios",
+        "name": "Madre de Dios",
+        "area_km2": 86512.7,
+        "pop_start": 2682,
+        "pop_end": 208667
+      },
+      {
+        "id": "per_moquegua",
+        "name": "Moquegua",
+        "area_km2": 17008.4,
+        "pop_start": 28786,
+        "pop_end": 194828
+      },
+      {
+        "id": "per_municipalidad_metropolitana_de_lima",
+        "name": "Municipalidad Metropolitana de Lima",
+        "area_km2": 3610.8,
+        "pop_start": 127076,
+        "pop_end": 10142492
+      },
+      {
+        "id": "per_pasco",
+        "name": "Pasco",
+        "area_km2": 29130.8,
+        "pop_start": 17212,
+        "pop_end": 253549
+      },
+      {
+        "id": "per_piura",
+        "name": "Piura",
+        "area_km2": 36344.4,
+        "pop_start": 135502,
+        "pop_end": 2115215
+      },
+      {
+        "id": "per_puno",
+        "name": "Puno",
+        "area_km2": 72655.7,
+        "pop_start": 256594,
+        "pop_end": 1232993
+      },
+      {
+        "id": "per_san_martin",
+        "name": "San Martín",
+        "area_km2": 51214.1,
+        "pop_start": 24855,
+        "pop_end": 967923
+      },
+      {
+        "id": "per_tacna",
+        "name": "Tacna",
+        "area_km2": 18323.3,
+        "pop_start": 11067,
+        "pop_end": 389226
+      },
+      {
+        "id": "per_tumbes",
+        "name": "Tumbes",
+        "area_km2": 6339.2,
+        "pop_start": 8098,
+        "pop_end": 256691
+      },
+      {
+        "id": "per_ucayali",
+        "name": "Ucayali",
+        "area_km2": 104969.6,
+        "pop_start": 13348,
+        "pop_end": 623868
+      }
+    ],
+    "settlement_count": 7644,
+    "countries": [
+      "Peru"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 0.53,
+    "top_10_settlements": [
+      {
+        "name": "Lima Metropolitana (Metro)",
+        "country": "Peru",
+        "peak_year": 2022,
+        "peak_pop": 11166200
+      },
+      {
+        "name": "Lima",
+        "country": "Peru",
+        "peak_year": 2025,
+        "peak_pop": 9600043
+      },
+      {
+        "name": "Arequipa",
+        "country": "Peru",
+        "peak_year": 2022,
+        "peak_pop": 1125400
+      },
+      {
+        "name": "Callao",
+        "country": "Peru",
+        "peak_year": 2025,
+        "peak_pop": 1043538
+      },
+      {
+        "name": "Trujillo",
+        "country": "Peru",
+        "peak_year": 2022,
+        "peak_pop": 1025100
+      },
+      {
+        "name": "Chiclayo",
+        "country": "Peru",
+        "peak_year": 2022,
+        "peak_pop": 663200
+      },
+      {
+        "name": "Piura",
+        "country": "Peru",
+        "peak_year": 2022,
+        "peak_pop": 547100
+      },
+      {
+        "name": "Cusco",
+        "country": "Peru",
+        "peak_year": 2022,
+        "peak_pop": 492400
+      },
+      {
+        "name": "Huancayo",
+        "country": "Peru",
+        "peak_year": 2022,
+        "peak_pop": 450900
+      },
+      {
+        "name": "Iquitos",
+        "country": "Peru",
+        "peak_year": 2022,
+        "peak_pop": 430700
+      }
+    ],
+    "hgis_row_count": 407,
+    "archival_pdf_count": 18
+  },
+  "andean_bolivia_independence": {
+    "index": 13,
+    "key": "andean_bolivia_independence",
+    "folder": "3.post_independence/5.andean_bolivia_independence",
+    "itinerary_title": "Andean Bolivia after Independence",
+    "subtitle": "La Paz, Oruro, Potosí, Cochabamba, Chuquisaca and Tarija, 1825-2025",
+    "domain": [
+      1825,
+      2026
+    ],
+    "total_area_km2": 459929.7,
+    "benchmark_years": [
+      1825,
+      1846,
+      1882,
+      1900,
+      1950,
+      1976,
+      1992,
+      2001,
+      2012,
+      2026
+    ],
+    "domain_totals": {
+      "1825": 998000,
+      "1846": 1250343,
+      "1882": 1234000,
+      "1900": 1492796,
+      "1950": 2593312,
+      "1976": 3699874,
+      "1992": 4742157,
+      "2001": 5829808,
+      "2012": 6869650,
+      "2026": 7700000
+    },
+    "subregion_count": 6,
+    "subregions_compact": [
+      {
+        "id": "bol_chuquisaca",
+        "name": "Chuquisaca",
+        "area_km2": 56070.1,
+        "pop_start": 118000,
+        "pop_end": 605000
+      },
+      {
+        "id": "bol_cochabamba",
+        "name": "Cochabamba",
+        "area_km2": 59205.0,
+        "pop_start": 225000,
+        "pop_end": 2042000
+      },
+      {
+        "id": "bol_la_paz",
+        "name": "La Paz",
+        "area_km2": 135692.7,
+        "pop_start": 320000,
+        "pop_end": 3065000
+      },
+      {
+        "id": "bol_oruro",
+        "name": "Oruro",
+        "area_km2": 54584.3,
+        "pop_start": 76000,
+        "pop_end": 582000
+      },
+      {
+        "id": "bol_potosi",
+        "name": "Potosí",
+        "area_km2": 111124.5,
+        "pop_start": 215000,
+        "pop_end": 862000
+      },
+      {
+        "id": "bol_tarija",
+        "name": "Tarija",
+        "area_km2": 43253.2,
+        "pop_start": 44000,
+        "pop_end": 544000
+      }
+    ],
+    "settlement_count": 1660,
+    "countries": [
+      "Bolivia"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 0.73,
+    "top_10_settlements": [
+      {
+        "name": "La Paz - El Alto (Metro)",
+        "country": "Bolivia",
+        "peak_year": 2024,
+        "peak_pop": 2430099
+      },
+      {
+        "name": "La Paz",
+        "country": "Bolivia",
+        "peak_year": 2026,
+        "peak_pop": 2259463
+      },
+      {
+        "name": "Cochabamba",
+        "country": "Bolivia",
+        "peak_year": 2026,
+        "peak_pop": 974543
+      },
+      {
+        "name": "El Alto",
+        "country": "Bolivia",
+        "peak_year": 2024,
+        "peak_pop": 885210
+      },
+      {
+        "name": "Oruro",
+        "country": "Bolivia",
+        "peak_year": 2026,
+        "peak_pop": 299271
+      },
+      {
+        "name": "Sucre",
+        "country": "Bolivia",
+        "peak_year": 2024,
+        "peak_pop": 296746
+      },
+      {
+        "name": "Tarija",
+        "country": "Bolivia",
+        "peak_year": 2024,
+        "peak_pop": 238749
+      },
+      {
+        "name": "Sacaba",
+        "country": "Bolivia",
+        "peak_year": 2024,
+        "peak_pop": 219092
+      },
+      {
+        "name": "Potosí",
+        "country": "Bolivia",
+        "peak_year": 2024,
+        "peak_pop": 218702
+      },
+      {
+        "name": "Quillacollo",
+        "country": "Bolivia",
+        "peak_year": 2026,
+        "peak_pop": 199716
+      }
+    ],
+    "hgis_row_count": 102,
+    "archival_pdf_count": 18
+  },
+  "chile_after_independence": {
+    "index": 14,
+    "key": "chile_after_independence",
+    "folder": "3.post_independence/6.chile_after_independence",
+    "itinerary_title": "Chile after Independence",
+    "subtitle": "Norte Grande, Central Valley, Araucanía and Austral Regional Censuses, 1818-2025",
+    "domain": [
+      1818,
+      2026
+    ],
+    "total_area_km2": 822942.2,
+    "benchmark_years": [
+      1835,
+      1854,
+      1865,
+      1875,
+      1885,
+      1895,
+      1907,
+      1920,
+      1930,
+      1940,
+      1952,
+      1960,
+      1970,
+      1982,
+      1992,
+      2002,
+      2017,
+      2024
+    ],
+    "domain_totals": {
+      "1835": 1010333,
+      "1854": 1439120,
+      "1865": 1819221,
+      "1875": 2075972,
+      "1885": 2507006,
+      "1895": 2712145,
+      "1907": 3249279,
+      "1920": 3753798,
+      "1930": 4287445,
+      "1940": 5023539,
+      "1952": 5932908,
+      "1960": 7374115,
+      "1970": 8884768,
+      "1982": 11329736,
+      "1992": 13265563,
+      "2002": 15051136,
+      "2017": 17574003,
+      "2024": 18480432
+    },
+    "subregion_count": 16,
+    "subregions_compact": [
+      {
+        "id": "chl_region_metropolitana_de_santiago",
+        "name": "Región Metropolitana de Santiago",
+        "area_km2": 19153.0,
+        "pop_start": 255121,
+        "pop_end": 7400741
+      },
+      {
+        "id": "chl_region_de_antofagasta",
+        "name": "Región de Antofagasta",
+        "area_km2": 129592.2,
+        "pop_start": 29192,
+        "pop_end": 635416
+      },
+      {
+        "id": "chl_region_de_arica_y_parinacota",
+        "name": "Región de Arica y Parinacota",
+        "area_km2": 20107.1,
+        "pop_start": 7956,
+        "pop_end": 244569
+      },
+      {
+        "id": "chl_region_de_atacama",
+        "name": "Región de Atacama",
+        "area_km2": 81483.9,
+        "pop_start": 16957,
+        "pop_end": 299180
+      },
+      {
+        "id": "chl_region_de_aysen_del_gral_ibanez_del_campo",
+        "name": "Región de Aysén del Gral.Ibañez del Campo",
+        "area_km2": 118830.1,
+        "pop_start": 3422,
+        "pop_end": 100745
+      },
+      {
+        "id": "chl_region_de_coquimbo",
+        "name": "Región de Coquimbo",
+        "area_km2": 45222.5,
+        "pop_start": 49397,
+        "pop_end": 832864
+      },
+      {
+        "id": "chl_region_de_la_araucania",
+        "name": "Región de La Araucanía",
+        "area_km2": 29875.7,
+        "pop_start": 106359,
+        "pop_end": 1010423
+      },
+      {
+        "id": "chl_region_de_los_lagos",
+        "name": "Región de Los Lagos",
+        "area_km2": 56233.9,
+        "pop_start": 65620,
+        "pop_end": 890284
+      },
+      {
+        "id": "chl_region_de_los_rios",
+        "name": "Región de Los Ríos",
+        "area_km2": 21692.7,
+        "pop_start": 38543,
+        "pop_end": 398230
+      },
+      {
+        "id": "chl_region_de_magallanes_y_antartica_chilena",
+        "name": "Región de Magallanes y Antártica Chilena",
+        "area_km2": 146423.5,
+        "pop_start": 9817,
+        "pop_end": 166537
+      },
+      {
+        "id": "chl_region_de_tarapaca",
+        "name": "Región de Tarapacá",
+        "area_km2": 45577.2,
+        "pop_start": 12980,
+        "pop_end": 369806
+      },
+      {
+        "id": "chl_region_de_valparaiso",
+        "name": "Región de Valparaíso",
+        "area_km2": 17624.8,
+        "pop_start": 109231,
+        "pop_end": 1896053
+      },
+      {
+        "id": "chl_region_de_nuble",
+        "name": "Región de Ñuble",
+        "area_km2": 16250.9,
+        "pop_start": 48909,
+        "pop_end": 512289
+      },
+      {
+        "id": "chl_region_del_bio_bio",
+        "name": "Región del Bío-Bío",
+        "area_km2": 27485.2,
+        "pop_start": 100894,
+        "pop_end": 1613059
+      },
+      {
+        "id": "chl_region_del_libertador_bernardo_o_higgins",
+        "name": "Región del Libertador Bernardo O'Higgins",
+        "area_km2": 17186.8,
+        "pop_start": 66680,
+        "pop_end": 987228
+      },
+      {
+        "id": "chl_region_del_maule",
+        "name": "Región del Maule",
+        "area_km2": 30202.8,
+        "pop_start": 89255,
+        "pop_end": 1123008
+      }
+    ],
+    "settlement_count": 2738,
+    "countries": [
+      "Chile"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 0.66,
+    "top_10_settlements": [
+      {
+        "name": "Gran Santiago (Metro)",
+        "country": "Chile",
+        "peak_year": 2017,
+        "peak_pop": 6160040
+      },
+      {
+        "name": "Santiago",
+        "country": "Chile",
+        "peak_year": 1960,
+        "peak_pop": 975964
+      },
+      {
+        "name": "Gran Valparaíso (Metro)",
+        "country": "Chile",
+        "peak_year": 2017,
+        "peak_pop": 901468
+      },
+      {
+        "name": "Gran Concepción (Metro)",
+        "country": "Chile",
+        "peak_year": 2017,
+        "peak_pop": 722929
+      },
+      {
+        "name": "Puente Alto",
+        "country": "Chile",
+        "peak_year": 2025,
+        "peak_pop": 671142
+      },
+      {
+        "name": "Maipú",
+        "country": "Chile",
+        "peak_year": 2025,
+        "peak_pop": 587189
+      },
+      {
+        "name": "Antofagasta",
+        "country": "Chile",
+        "peak_year": 2025,
+        "peak_pop": 447224
+      },
+      {
+        "name": "La Florida",
+        "country": "Chile",
+        "peak_year": 2025,
+        "peak_pop": 407764
+      },
+      {
+        "name": "Gran La Serena (Metro)",
+        "country": "Chile",
+        "peak_year": 2017,
+        "peak_pop": 401938
+      },
+      {
+        "name": "Viña del Mar",
+        "country": "Chile",
+        "peak_year": 2025,
+        "peak_pop": 373551
+      }
+    ],
+    "hgis_row_count": 323,
+    "archival_pdf_count": 18
+  },
+  "argentina_after_independence": {
+    "index": 15,
+    "key": "argentina_after_independence",
+    "folder": "3.post_independence/7.argentina_after_independence",
+    "itinerary_title": "Argentina after Independence",
+    "subtitle": "European Mass Immigration, Pampean Expansion and Provincial Censuses, 1810-2025",
+    "domain": [
+      1810,
+      2026
+    ],
+    "total_area_km2": 2816800.5,
+    "benchmark_years": [
+      1869,
+      1895,
+      1914,
+      1947,
+      1960,
+      1970,
+      1980,
+      1991,
+      2001,
+      2010,
+      2022
+    ],
+    "domain_totals": {
+      "1869": 1877491,
+      "1895": 4044911,
+      "1914": 7882750,
+      "1947": 16105214,
+      "1960": 20902000,
+      "1970": 23364000,
+      "1980": 27862771,
+      "1991": 32615528,
+      "2001": 36260130,
+      "2010": 40117096,
+      "2022": 45892285
+    },
+    "subregion_count": 24,
+    "subregions_compact": [
+      {
+        "id": "arg_buenos_aires",
+        "name": "Buenos Aires",
+        "area_km2": 299870.9,
+        "pop_start": 307761,
+        "pop_end": 17523996
+      },
+      {
+        "id": "arg_catamarca",
+        "name": "Catamarca",
+        "area_km2": 102963.5,
+        "pop_start": 79962,
+        "pop_end": 429562
+      },
+      {
+        "id": "arg_chaco",
+        "name": "Chaco",
+        "area_km2": 101444.6,
+        "pop_start": 45291,
+        "pop_end": 1129606
+      },
+      {
+        "id": "arg_chubut",
+        "name": "Chubut",
+        "area_km2": 225051.1,
+        "pop_start": 11408,
+        "pop_end": 592621
+      },
+      {
+        "id": "arg_ciudad_autonoma_de_buenos_aires",
+        "name": "Ciudad Autónoma de Buenos Aires",
+        "area_km2": 494.5,
+        "pop_start": 187346,
+        "pop_end": 3121707
+      },
+      {
+        "id": "arg_corrientes",
+        "name": "Corrientes",
+        "area_km2": 92999.2,
+        "pop_start": 129023,
+        "pop_end": 1212696
+      },
+      {
+        "id": "arg_cordoba",
+        "name": "Córdoba",
+        "area_km2": 155433.4,
+        "pop_start": 210508,
+        "pop_end": 3840905
+      },
+      {
+        "id": "arg_entre_rios",
+        "name": "Entre Ríos",
+        "area_km2": 84941.5,
+        "pop_start": 134271,
+        "pop_end": 1425578
+      },
+      {
+        "id": "arg_formosa",
+        "name": "Formosa",
+        "area_km2": 84937.3,
+        "pop_start": 9537,
+        "pop_end": 607419
+      },
+      {
+        "id": "arg_jujuy",
+        "name": "Jujuy",
+        "area_km2": 60450.9,
+        "pop_start": 49379,
+        "pop_end": 811611
+      },
+      {
+        "id": "arg_la_pampa",
+        "name": "La Pampa",
+        "area_km2": 147432.6,
+        "pop_start": 21000,
+        "pop_end": 361859
+      },
+      {
+        "id": "arg_la_rioja",
+        "name": "La Rioja",
+        "area_km2": 92190.9,
+        "pop_start": 48746,
+        "pop_end": 383865
+      },
+      {
+        "id": "arg_mendoza",
+        "name": "Mendoza",
+        "area_km2": 144179.3,
+        "pop_start": 65413,
+        "pop_end": 2043540
+      },
+      {
+        "id": "arg_misiones",
+        "name": "Misiones",
+        "area_km2": 35594.9,
+        "pop_start": 3000,
+        "pop_end": 1278873
+      },
+      {
+        "id": "arg_neuquen",
+        "name": "Neuquén",
+        "area_km2": 102857.4,
+        "pop_start": 14278,
+        "pop_end": 710814
+      },
+      {
+        "id": "arg_rio_negro",
+        "name": "Río Negro",
+        "area_km2": 198435.7,
+        "pop_start": 20894,
+        "pop_end": 750768
+      },
+      {
+        "id": "arg_salta",
+        "name": "Salta",
+        "area_km2": 148989.2,
+        "pop_start": 88933,
+        "pop_end": 1441351
+      },
+      {
+        "id": "arg_san_juan",
+        "name": "San Juan",
+        "area_km2": 96140.5,
+        "pop_start": 60319,
+        "pop_end": 822853
+      },
+      {
+        "id": "arg_san_luis",
+        "name": "San Luis",
+        "area_km2": 82451.1,
+        "pop_start": 53294,
+        "pop_end": 542069
+      },
+      {
+        "id": "arg_santa_cruz",
+        "name": "Santa Cruz",
+        "area_km2": 245406.6,
+        "pop_start": 4921,
+        "pop_end": 337226
+      },
+      {
+        "id": "arg_santa_fe",
+        "name": "Santa Fe",
+        "area_km2": 132001.5,
+        "pop_start": 89117,
+        "pop_end": 3544908
+      },
+      {
+        "id": "arg_santiago_del_estero",
+        "name": "Santiago del Estero",
+        "area_km2": 135369.2,
+        "pop_start": 132898,
+        "pop_end": 1060906
+      },
+      {
+        "id": "arg_tierra_del_fuego",
+        "name": "Tierra del Fuego",
+        "area_km2": 21075.6,
+        "pop_start": 1239,
+        "pop_end": 185732
+      },
+      {
+        "id": "arg_tucuman",
+        "name": "Tucumán",
+        "area_km2": 26089.1,
+        "pop_start": 108953,
+        "pop_end": 1731820
+      }
+    ],
+    "settlement_count": 3892,
+    "countries": [
+      "Argentina"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 0.65,
+    "top_10_settlements": [
+      {
+        "name": "Gran Buenos Aires (Metro)",
+        "country": "Argentina",
+        "peak_year": 2022,
+        "peak_pop": 16224751
+      },
+      {
+        "name": "Buenos Aires",
+        "country": "Argentina",
+        "peak_year": 1960,
+        "peak_pop": 3487948
+      },
+      {
+        "name": "La Matanza",
+        "country": "Argentina",
+        "peak_year": 2022,
+        "peak_pop": 1841247
+      },
+      {
+        "name": "Gran Córdoba (Metro)",
+        "country": "Argentina",
+        "peak_year": 2022,
+        "peak_pop": 1705741
+      },
+      {
+        "name": "Córdoba",
+        "country": "Argentina",
+        "peak_year": 2022,
+        "peak_pop": 1505250
+      },
+      {
+        "name": "Gran Rosario (Metro)",
+        "country": "Argentina",
+        "peak_year": 2022,
+        "peak_pop": 1429292
+      },
+      {
+        "name": "Rosario",
+        "country": "Argentina",
+        "peak_year": 2010,
+        "peak_pop": 1257731
+      },
+      {
+        "name": "Gran Mendoza (Metro)",
+        "country": "Argentina",
+        "peak_year": 2022,
+        "peak_pop": 1056893
+      },
+      {
+        "name": "Gran Tucumán (Metro)",
+        "country": "Argentina",
+        "peak_year": 2022,
+        "peak_pop": 1052194
+      },
+      {
+        "name": "Mendoza",
+        "country": "Argentina",
+        "peak_year": 2010,
+        "peak_pop": 937154
+      }
+    ],
+    "hgis_row_count": 371,
+    "archival_pdf_count": 18
+  },
+  "uruguay_after_independence": {
+    "index": 16,
+    "key": "uruguay_after_independence",
+    "folder": "3.post_independence/8.uruguay_after_independence",
+    "itinerary_title": "Uruguay after Independence",
+    "subtitle": "Montevideo Primacy, Early Demographic Transition and Departmental Censuses",
+    "domain": [
+      1830,
+      2026
+    ],
+    "total_area_km2": 183864.5,
+    "benchmark_years": [
+      1852,
+      1860,
+      1908,
+      1941,
+      1953,
+      1963,
+      1975,
+      1985,
+      1996,
+      2004,
+      2011,
+      2026
+    ],
+    "domain_totals": {
+      "1852": 159333,
+      "1860": 229481,
+      "1908": 1042686,
+      "1941": 2185626,
+      "1953": 2590158,
+      "1963": 2595510,
+      "1975": 2788429,
+      "1985": 2955241,
+      "1996": 3163763,
+      "2004": 3241003,
+      "2011": 3286314,
+      "2026": 3480601
+    },
+    "subregion_count": 19,
+    "subregions_compact": [
+      {
+        "id": "ury_artigas",
+        "name": "Artigas",
+        "area_km2": 15141.8,
+        "pop_start": 3331,
+        "pop_end": 77296
+      },
+      {
+        "id": "ury_canelones",
+        "name": "Canelones",
+        "area_km2": 5304.2,
+        "pop_start": 17817,
+        "pop_end": 621285
+      },
+      {
+        "id": "ury_cerro_largo",
+        "name": "Cerro Largo",
+        "area_km2": 13041.8,
+        "pop_start": 6451,
+        "pop_end": 90304
+      },
+      {
+        "id": "ury_colonia",
+        "name": "Colonia",
+        "area_km2": 7035.0,
+        "pop_start": 7971,
+        "pop_end": 135916
+      },
+      {
+        "id": "ury_durazno",
+        "name": "Durazno",
+        "area_km2": 11450.1,
+        "pop_start": 5591,
+        "pop_end": 61922
+      },
+      {
+        "id": "ury_flores",
+        "name": "Flores",
+        "area_km2": 6153.9,
+        "pop_start": 2035,
+        "pop_end": 25911
+      },
+      {
+        "id": "ury_florida",
+        "name": "Florida",
+        "area_km2": 9564.9,
+        "pop_start": 6999,
+        "pop_end": 69951
+      },
+      {
+        "id": "ury_lavalleja",
+        "name": "Lavalleja",
+        "area_km2": 9473.8,
+        "pop_start": 8089,
+        "pop_end": 58120
+      },
+      {
+        "id": "ury_maldonado",
+        "name": "Maldonado",
+        "area_km2": 5797.8,
+        "pop_start": 9733,
+        "pop_end": 218438
+      },
+      {
+        "id": "ury_montevideo",
+        "name": "Montevideo",
+        "area_km2": 986.6,
+        "pop_start": 33994,
+        "pop_end": 1271513
+      },
+      {
+        "id": "ury_paysandu",
+        "name": "Paysandú",
+        "area_km2": 15426.9,
+        "pop_start": 6247,
+        "pop_end": 121451
+      },
+      {
+        "id": "ury_rivera",
+        "name": "Rivera",
+        "area_km2": 12442.3,
+        "pop_start": 4516,
+        "pop_end": 109075
+      },
+      {
+        "id": "ury_rocha",
+        "name": "Rocha",
+        "area_km2": 9610.6,
+        "pop_start": 4318,
+        "pop_end": 81095
+      },
+      {
+        "id": "ury_rio_negro",
+        "name": "Río Negro",
+        "area_km2": 10756.5,
+        "pop_start": 2523,
+        "pop_end": 56959
+      },
+      {
+        "id": "ury_salto",
+        "name": "Salto",
+        "area_km2": 12757.7,
+        "pop_start": 7364,
+        "pop_end": 136111
+      },
+      {
+        "id": "ury_san_jose",
+        "name": "San José",
+        "area_km2": 5815.8,
+        "pop_start": 13114,
+        "pop_end": 120428
+      },
+      {
+        "id": "ury_soriano",
+        "name": "Soriano",
+        "area_km2": 8879.0,
+        "pop_start": 9031,
+        "pop_end": 82602
+      },
+      {
+        "id": "ury_tacuarembo",
+        "name": "Tacuarembó",
+        "area_km2": 12575.3,
+        "pop_start": 6567,
+        "pop_end": 95627
+      },
+      {
+        "id": "ury_treinta_y_tres",
+        "name": "Treinta y Tres",
+        "area_km2": 11650.5,
+        "pop_start": 3642,
+        "pop_end": 46597
+      }
+    ],
+    "settlement_count": 574,
+    "countries": [
+      "Uruguay"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 1.41,
+    "top_10_settlements": [
+      {
+        "name": "Montevideo (Metro)",
+        "country": "Uruguay",
+        "peak_year": 2011,
+        "peak_pop": 1596673
+      },
+      {
+        "name": "Montevideo",
+        "country": "Uruguay",
+        "peak_year": 1996,
+        "peak_pop": 1307562
+      },
+      {
+        "name": "Ciudad de la Costa",
+        "country": "Uruguay",
+        "peak_year": 2023,
+        "peak_pop": 113252
+      },
+      {
+        "name": "Salto",
+        "country": "Uruguay",
+        "peak_year": 2023,
+        "peak_pop": 112527
+      },
+      {
+        "name": "Maldonado",
+        "country": "Uruguay",
+        "peak_year": 2023,
+        "peak_pop": 100985
+      },
+      {
+        "name": "Rivera",
+        "country": "Uruguay",
+        "peak_year": 2023,
+        "peak_pop": 82602
+      },
+      {
+        "name": "Paysandu",
+        "country": "Uruguay",
+        "peak_year": 2023,
+        "peak_pop": 79457
+      },
+      {
+        "name": "Las Piedras",
+        "country": "Uruguay",
+        "peak_year": 2011,
+        "peak_pop": 71258
+      },
+      {
+        "name": "Tacuarembo",
+        "country": "Uruguay",
+        "peak_year": 2023,
+        "peak_pop": 58707
+      },
+      {
+        "name": "Melo",
+        "country": "Uruguay",
+        "peak_year": 2023,
+        "peak_pop": 55633
+      }
+    ],
+    "hgis_row_count": 298,
+    "archival_pdf_count": 18
+  },
+  "falklands_south_atlantic": {
+    "index": 17,
+    "key": "falklands_south_atlantic",
+    "folder": "3.post_independence/9.falklands_south_atlantic",
+    "itinerary_title": "The Falklands and South Atlantic Islands",
+    "subtitle": "East and West Falkland, South Georgia and the South Sandwich Islands, 1764-2025",
+    "domain": [
+      1764,
+      2026
+    ],
+    "total_area_km2": 27743.3,
+    "benchmark_years": [
+      1764,
+      1800,
+      1833,
+      1851,
+      1871,
+      1891,
+      1911,
+      1931,
+      1953,
+      1972,
+      1986,
+      1996,
+      2006,
+      2016,
+      2021
+    ],
+    "domain_totals": {
+      "1764": 49,
+      "1800": 95,
+      "1833": 60,
+      "1851": 302,
+      "1871": 826,
+      "1891": 1804,
+      "1911": 2922,
+      "1931": 3242,
+      "1953": 2930,
+      "1972": 1979,
+      "1986": 1905,
+      "1996": 2584,
+      "2006": 2975,
+      "2016": 3418,
+      "2021": 3682
+    },
+    "subregion_count": 4,
+    "subregions_compact": [
+      {
+        "id": "flk_east_falkland",
+        "name": "East Falkland (Stanley & Camp)",
+        "area_km2": 9768.1,
+        "pop_start": 29,
+        "pop_end": 3531
+      },
+      {
+        "id": "flk_west_falkland",
+        "name": "West Falkland & Outer Islands",
+        "area_km2": 10097.5,
+        "pop_start": 5,
+        "pop_end": 131
+      },
+      {
+        "id": "sgs_south_georgia",
+        "name": "South Georgia",
+        "area_km2": 6149.0,
+        "pop_start": 15,
+        "pop_end": 20
+      },
+      {
+        "id": "sgs_south_sandwich",
+        "name": "South Sandwich Islands",
+        "area_km2": 1728.7,
+        "pop_start": 0,
+        "pop_end": 0
+      }
+    ],
+    "settlement_count": 62,
+    "countries": [
+      "Falkland Islands",
+      "South Georgia and the Islands"
+    ],
+    "crowd_share_overall": 0.0,
+    "saturation_marginal_gain_pct": 1.64,
+    "top_10_settlements": [
+      {
+        "name": "Stanley",
+        "country": "Falkland Islands",
+        "peak_year": 2021,
+        "peak_pop": 2964
+      },
+      {
+        "name": "RAF Mount Pleasant",
+        "country": "Falkland Islands",
+        "peak_year": 1986,
+        "peak_pop": 540
+      },
+      {
+        "name": "Leith Harbour",
+        "country": "South Georgia and the Islands",
+        "peak_year": 1937,
+        "peak_pop": 510
+      },
+      {
+        "name": "Husvik",
+        "country": "South Georgia and the Islands",
+        "peak_year": 1937,
+        "peak_pop": 365
+      },
+      {
+        "name": "Stromness",
+        "country": "South Georgia and the Islands",
+        "peak_year": 1930,
+        "peak_pop": 295
+      },
+      {
+        "name": "Ocean Harbour",
+        "country": "South Georgia and the Islands",
+        "peak_year": 1914,
+        "peak_pop": 240
+      },
+      {
+        "name": "Prince Olav Harbour",
+        "country": "South Georgia and the Islands",
+        "peak_year": 1920,
+        "peak_pop": 225
+      },
+      {
+        "name": "Goose Green",
+        "country": "Falkland Islands",
+        "peak_year": 1931,
+        "peak_pop": 174
+      },
+      {
+        "name": "Darwin",
+        "country": "Falkland Islands",
+        "peak_year": 1901,
+        "peak_pop": 164
+      },
+      {
+        "name": "Godthul",
+        "country": "South Georgia and the Islands",
+        "peak_year": 1917,
+        "peak_pop": 145
+      }
+    ],
+    "hgis_row_count": 72,
+    "archival_pdf_count": 18
+  }
+}

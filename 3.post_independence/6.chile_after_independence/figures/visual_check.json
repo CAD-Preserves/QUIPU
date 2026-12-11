@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 2)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "chile_after_independence_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Upright equal-area vector map of Chile (1818-2026) with a clean framed Juan Fernandez inset on the left and Rapa Nui strictly excluded; seven north-south city labels (Gran Iquique through Puerto Montt) and 3-column regional legend have zero overlaps."
+    },
+    {
+      "file": "chile_after_independence_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks Chile chapter total from 1835 to 2024 reaching 18,5M with Santiago Metropolitan, Valparaiso, Bio-Bio, and Maule clearly legible beneath an unoccluded legend; Panel B ranks 2024 densities from Metropolitan (386) to Los Lagos (15,8)."
+    },
+    {
+      "file": "chile_after_independence_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks twelve Chilean settlements from Gran Santiago (Metro) at 6,16M to San Bernardo at 348,6k with European comma decimals and ample right margin; Panel B log-log plot (n=354, alpha=1,01, R^2=0,92) features plain human ticks and rendered MathText."
+    }
+  ]
+}

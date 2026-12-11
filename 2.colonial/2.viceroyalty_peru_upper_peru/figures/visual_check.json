@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 1)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "viceroyalty_peru_upper_peru_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp eleven-intendencia Viceroyalty of Peru and Upper Peru vector map (1542-1825) in upright equal-area projection with zero modern Admin-0 borders; seven callouts (Lima, San Juan de la Frontera, Cusco, Arequipa, La Paz, Oruro, Potosi) and bottom 11-entry legend render cleanly without collision."
+    },
+    {
+      "file": "viceroyalty_peru_upper_peru_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots the 1542-1825 decline from ~4,15M to a ~1,5M trough and recovery to ~2,4M with an unobstructed upper-right legend; Panel B shows 10 intendencia densities in 1825 (5,7 down to 0,96 inhab./km^2) with European commas on 0-6 ticks."
+    },
+    {
+      "file": "viceroyalty_peru_upper_peru_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A charts 12 colonial Peru settlements led by Potosi (160k) and Lima (63,8k) down to Chucuito (16,4k) with clean non-overlapping bars and labels; Panel B shows crisp log-log fit (n=546, alpha = 0,67, R^2 = 0,97) with plain human ticks."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 2)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "venezuela_after_independence_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Upright equal-area vector map of Venezuela (1830-2026) with Essequibo strictly excluded along the eastern frontier; seven urban callouts (Maracaibo through Ciudad Guayana) and 3-column state legend display zero overlaps, spine bleeds, or clipping."
+    },
+    {
+      "file": "venezuela_after_independence_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows Venezuela chapter total climbing past 34M from 1873 to 2024 with Zulia, Miranda, Carabobo, and Lara separated cleanly below an unoccluded legend; Panel B ranks 2024 densities from Distrito Capital (2.257) down to Zulia (95) in plain numerals."
+    },
+    {
+      "file": "venezuela_after_independence_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks twelve Venezuelan settlements from Caracas (Metro) at 3,38M to Ciudad Bolivar at 425k on a 0-3M European-decimal axis; Panel B log-log rank-size curve (n=422, alpha=0,83, R^2=0,98) renders crisp MathText and plain 10k-1M ticks."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "aligned_plates": [],
+  "approved_at": "2026-12-02T22:26:40.998Z",
+  "auditor_conv_id": "bf53b9cb-ae43-4e50-8441-c0ca2f0511f0",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1500_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1500_zoom_crops.png",
+      "notes": "Lossless HR trace (simplify_tol=0.0, 4x scale) of Chinchaysuyo 1-18, Antisuyo 1-9 incl 5.Omasayo, Contisuyo, and Collasuyo 4.Collagua plus Lake Titicaca aligns cleanly with zero coastal overhang and uid=0 Amazon/Chaco/Patagonia.",
+      "plate_id": "plate_1500_tahuantinsuyo"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1600_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1600_zoom_crops.png",
+      "notes": "Tier-2 SVG extraction (simplify_tol=0.0, 3x scale) of Venezuela, Santa Fe de Bogota, Quito, Lima, Charcas, and Chile tracks Gulf of Venezuela, Trinidad, and Andean borders with solid non-hole fills and clean uid=0 interiors.",
+      "plate_id": "plate_1600_audiencias_peru"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1820_arg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1820_arg_zoom_crops.png",
+      "notes": "Tier-2 SVG extraction (simplify_tol=0.0, 7x scale) of 13 Argentine provinces plus Banda Oriental aligns cleanly along Rios Parana, Uruguay, and Salado with zero text-glyph holes and Patagonia/Chaco Pueblos Originarios preserved as uid=0.",
+      "plate_id": "plate_1821_argentina"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1824_gc_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1824_gc_zoom_crops.png",
+      "notes": "Round 2 verified clean: stripped SVG label/city-star/river layers in plate_1824_gran_colombia_clean.svg (simplify_tol=0.0, 6x scale); Zoom 1-4 show solid polygons across Magdalena, Cauca, Cundinamarca, Boyaca, Zulia, Apure, Venezuela, Orinoco, Ecuador, Guayaquil, and Azuay with zero glyph holes and intact Lake Maracaibo/Cienaga Grande coastlines.",
+      "plate_id": "plate_1824_gran_colombia"
+    }
+  ],
+  "inspected_overlay_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1500_blind_blend.png",
+      "notes": "Lossless 4x HR trace (simplify_tol=0.0) of 4 Tahuantinsuyo Suyus aligns with Pacific coast, Titicaca, and Andean-Amazonian frontier without staircases."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1600_blind_blend.png",
+      "notes": "Tier-2 SVG extraction (3x scale, simplify_tol=0.0) of 6 Real Audiencias tracks Gulf of Venezuela, Trinidad, and Pacific coast without holes."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1820_arg_blind_blend.png",
+      "notes": "Tier-2 SVG extraction (7x scale, simplify_tol=0.0) of 13 Argentine provinces plus Banda Oriental aligns cleanly along Rios Parana and Uruguay."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1824_gc_blind_blend.png",
+      "notes": "Round-2 clean Tier-2 SVG extraction (6x scale, simplify_tol=0.0) of 11 Gran Colombia departments with all glyph/star/river cutouts eliminated."
+    }
+  ],
+  "inspected_visual_pngs": [
+    {
+      "file": "qa_quipu_1500.png",
+      "notes": "Four Tahuantinsuyo Suyus (Chinchaysuyo 1-18, Antisuyo 1-9 incl 5.Omasayo, Contisuyo, Collasuyo 4.Collagua) plus Lake Titicaca intact with uid=0 Amazon/Chaco/Patagonia interiors and PRETA split on Antisuyo."
+    },
+    {
+      "file": "qa_quipu_1600.png",
+      "notes": "Six colonial Audiencias/Gobernaciones (Venezuela, Santa Fe de Bogota, Quito, Lima, Charcas, Chile; pop 2,691,800) with Lake Titicaca water cutout and unadministered Amazon/Chaco/Araucania/Patagonia uid=0."
+    },
+    {
+      "file": "qa_quipu_1710.png",
+      "notes": "HGIS de las Indias 199 units across New Granada, Peru, Charcas, Rio de la Plata, and Chile with zero inland holes or stray islands and Moxos enumerated."
+    },
+    {
+      "file": "qa_quipu_1800.png",
+      "notes": "Late-colonial 123 units (87 enumerated, pop 4,278,078) spanning Caracas, Tunja, Tarma, Cuzco, La Paz, and Potosi with solid polygons and unadministered Patagonia/Chaco."
+    },
+    {
+      "file": "qa_quipu_1820.png",
+      "notes": "Rebuilt Round-2 composite of 43 units (enum=43, pop 5,571,580) uniting clean Gran Colombia departments, 13 Argentine provinces plus Banda Oriental, and Peru/Bolivia/Chile without text-glyph holes."
+    },
+    {
+      "file": "qa_quipu_1860.png",
+      "notes": "Mid-19th-century 103 units (102 enumerated, pop 12,012,899) showing consolidated Colombian states, Venezuela, Ecuador, Peru, Bolivia, Chile, and Argentine provinces."
+    },
+    {
+      "file": "qa_quipu_1950.png",
+      "notes": "Modern mid-century 166 units (enum=166, pop 55,712,348) across Andean republics and Argentina/Uruguay/Paraguay with zero unenumerated polygons and full island insets."
+    },
+    {
+      "file": "qa_quipu_2026.png",
+      "notes": "Contemporary 175 units (enum=175, pop 216,815,421) passing audit_areal_masks with errors=0 across all 104 raster+meta layers (1500..2026) and PRETA-QUIPU seam verified."
+    }
+  ],
+  "plate_audits": [
+    {
+      "audited_at": "2026-12-02T22:10:30.043Z",
+      "auditor_id": "bf53b9cb-ae43-4e50-8441-c0ca2f0511f0",
+      "blind_overlay": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1500_blind_blend.png",
+      "iterations": 1,
+      "notes": "Lossless HR trace (simplify_tol=0.0, 4x scale) of Chinchaysuyo 1-18, Antisuyo 1-9 incl 5.Omasayo, Contisuyo, and Collasuyo 4.Collagua plus Lake Titicaca aligns cleanly with zero coastal overhang and uid=0 Amazon/Chaco/Patagonia.",
+      "plate_id": "plate_1500_tahuantinsuyo",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1500_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:10:45.573Z",
+      "auditor_id": "bf53b9cb-ae43-4e50-8441-c0ca2f0511f0",
+      "blind_overlay": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1600_blind_blend.png",
+      "iterations": 1,
+      "notes": "Tier-2 SVG extraction (simplify_tol=0.0, 3x scale) of Venezuela, Santa Fe de Bogota, Quito, Lima, Charcas, and Chile tracks Gulf of Venezuela, Trinidad, and Andean borders with solid non-hole fills and clean uid=0 interiors.",
+      "plate_id": "plate_1600_audiencias_peru",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1600_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:10:52.277Z",
+      "auditor_id": "bf53b9cb-ae43-4e50-8441-c0ca2f0511f0",
+      "blind_overlay": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1820_arg_blind_blend.png",
+      "iterations": 1,
+      "notes": "Tier-2 SVG extraction (simplify_tol=0.0, 7x scale) of 13 Argentine provinces plus Banda Oriental aligns cleanly along Rios Parana, Uruguay, and Salado with zero text-glyph holes and Patagonia/Chaco Pueblos Originarios preserved as uid=0.",
+      "plate_id": "plate_1821_argentina",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1820_arg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T22:26:01.441Z",
+      "auditor_id": "bf53b9cb-ae43-4e50-8441-c0ca2f0511f0",
+      "blind_overlay": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1824_gc_blind_blend.png",
+      "iterations": 2,
+      "notes": "Round 2 verified clean: stripped SVG label/city-star/river layers in plate_1824_gran_colombia_clean.svg (simplify_tol=0.0, 6x scale); Zoom 1-4 show solid polygons across Magdalena, Cauca, Cundinamarca, Boyaca, Zulia, Apure, Venezuela, Orinoco, Ecuador, Guayaquil, and Azuay with zero glyph holes and intact Lake Maracaibo/Cienaga Grande coastlines.",
+      "plate_id": "plate_1824_gran_colombia",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/overlay_checks/QUIPU_trace_1824_gc_zoom_crops.png"
+    }
+  ],
+  "plate_manifest": "",
+  "region": "QUIPU",
+  "round": 2,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "8a61f4cc-f9bf-49b6-8ec1-05f6cb429ed1",
+  "worker_role": "viscount_subadmin_worker"
+}

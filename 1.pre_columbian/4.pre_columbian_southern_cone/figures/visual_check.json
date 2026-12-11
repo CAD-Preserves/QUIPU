@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 1)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "pre_columbian_southern_cone_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp seven-region Pre-Columbian Southern Cone vector map (10000BC-1500AD) in upright equal-area projection with zero modern Admin-0 borders; all seven settlement callouts (San Pedro de Atacama, Quilmes, Suquia Comechingon, Mapocho Picunche, Penco Bio-Bio, Imperial Carahue, Osorno Rahue) and bottom legend are cleanly spaced."
+    },
+    {
+      "file": "pre_columbian_southern_cone_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows Holocene growth to ~1,8M with European decimal y-ticks (250k to 2M, including 1,25M/1,5M/1,75M) and clear upper-left legend; Panel B displays 1500AD densities from 2,42 down to 0,06 inhab./km^2 on 0-2,4 ticks with zero overlap."
+    },
+    {
+      "file": "pre_columbian_southern_cone_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A displays 12 settlements from Imperial Carahue (16,4k) to San Pedro de Atacama (6,2k) on 0-18k ticks; Panel B plots log-log rank-size (n=69) with y-ticks 500-20k, x-ticks 1-100, rendered MathText (alpha = 0,49, R^2 = 0,97), and zero clipping."
+    }
+  ]
+}

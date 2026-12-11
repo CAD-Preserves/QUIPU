@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 1)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "spanish_conquest_andes_collapse_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp six-region Spanish Conquest Andean vector map (1525-1650) in upright equal-area projection with zero modern Admin-0 borders; seven callouts (Quito, Cajamarca, Lima, Cusco, Chucuito, Potosi, Santiago) and the six-entry bottom legend are completely free of overlaps or spine crossings."
+    },
+    {
+      "file": "spanish_conquest_andes_collapse_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A depicts the 1525-1650 demographic collapse from ~12M to ~2,6M with the upper-right legend sitting cleanly in empty whitespace; Panel B charts 1650 densities (0,89 down to 0,52 inhab./km^2) using European commas across 0-1 ticks."
+    },
+    {
+      "file": "spanish_conquest_andes_collapse_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A bars 12 conquest-era cities headed by Potosi (160k) and Cusco (58k) down to Ayacucho (12,4k) on 0-180k ticks; Panel B presents log-log rank-size (n=132) with cleanly rendered MathText (alpha = 0,69, R^2 = 0,96) and unobstructed bottom-left legend."
+    }
+  ]
+}

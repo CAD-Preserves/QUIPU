@@ -1,0 +1,41 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 1)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "quipu_areal_coverage_hero.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Six-panel (A-F) upright equal-area vector map progression from 10000BC Pre-Columbian regions through Tawantinsuyu, Conquest, Viceroyalties, Andean Republics, and Southern Cone with crisp Falkland Islands inset in Panel F; zero modern Admin-0 background borders or clipped titles."
+    },
+    {
+      "file": "quipu_holocene_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory pairing Panel A log-scale Holocene curve (10000BC-2025, ticks 1M/10M/100M, bottom-right legend) with Panel B linear post-1500 growth (0-250M, top-left legend); plain semantic counts, zero scientific notation, and zero label overlap."
+    },
+    {
+      "file": "quipu_kriging_diagnostics.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four-panel diagnostic combining Panel A variograms with European decimals and rendered MathText (R^2 = 0,999, tau_1 = 1,35, tau_2 = 2,9), Panel B heritage register stacked bars (51,4k/26,4k/24k, total 101,9k), and Panels C-D 1500AD/1900AD 5-arcminute population surfaces with magma colorbar (1 to 10k)."
+    },
+    {
+      "file": "quipu_hgis_regimes.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four-panel (1500AD, 1780, 1900, 2020) crisp vector choropleth density maps in upright equal-area projection with shared YlOrRd logarithmic colorbar labelled Inhab. / km^2 (ticks 0,1/1/10/100); clean river hydrography, zero modern Admin-0 background borders, and zero clipped text."
+    }
+  ]
+}

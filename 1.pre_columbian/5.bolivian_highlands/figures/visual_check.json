@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_bolivian_highlands_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of the six Pre-Columbian Bolivian Highlands HydroBASINS Level 6 divisions (n=316 settlements, 405,4k km2) with non-overlapping callouts for Copacabana, Tiwanaku, Chuquiabo (La Paz), Cochabamba (Sierra Mokho), Incallajta, Paria (Oruro) and Choquechaca (Chuquisaca) cleanly framed above the 3-column legend."
+    },
+    {
+      "file": "fig2_bolivian_highlands_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A tracking Holocene growth from 7,05k in 10000BC through the Tiwanaku Middle Horizon zenith (1,22M in 1000AD), post-collapse trough (1,19M in 1100AD) and Inca Qullasuyu peak (1,41M in 1500AD) before 1535AD contact shock (1,25M), alongside Panel B ranking the top 10 settlements led by Tiwanaku (35k), Cochabamba (18,5k), Chuquiabo (14,5k), Quillacollo (12k) and Choquechaca (11,5k)."
+    }
+  ]
+}

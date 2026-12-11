@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 2)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "peru_after_independence_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp upright equal-area vector map of Peru (1821-2026) covering all departments and Callao; seven urban callouts (Piura, Chiclayo, Trujillo, Lima Metropolitan, Huancayo, Cusco, Arequipa) and 3-column legend remain cleanly separated and unclipped."
+    },
+    {
+      "file": "peru_after_independence_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A traces Peru chapter total approaching 34M alongside Lima, Piura, La Libertad, and Arequipa with zero legend collision; Panel B ranks 2025 densities from Lima (2.809) and El Callao (1.447) down to Junin (32,7) using European decimals and dot thousands."
+    },
+    {
+      "file": "peru_after_independence_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A lists twelve Peruvian settlements from Lima Metropolitana at 11,17M to Tacna at 334k with unclipped right labels; Panel B log-log rank-size fit (n=1.795, alpha=1, R^2=0,98) uses plain 1k-10M ticks and clean rendered MathText."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 1)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "pre_columbian_northern_andes_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp five-region Pre-Columbian Northern Andes vector map (10000BC-1500AD) in upright equal-area projection without modern Admin-0 borders; all seven callouts (Pocigueica, Finzenu, Panzenu, Hunza, Bacata, Mesitas, Pasto Quillacinga) and the bottom five-entry legend are completely clear and non-overlapping."
+    },
+    {
+      "file": "pre_columbian_northern_andes_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A displays 9000BC-1500AD sub-regional curves rising to ~4,15M with an unobstructed upper-left legend; Panel B ranks 1500AD densities (5,9 down to 0,56 inhab./km^2) with European commas, clean ticks (0-6), and zero clipped labels."
+    },
+    {
+      "file": "pre_columbian_northern_andes_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 12 largest Pre-Columbian Northern Andean settlements from Bacata (31,5k) to Pasto Quillacinga (8,6k) on a 0-30k axis; Panel B plots log-log rank-size (n=95) with rendered MathText power fit (alpha = 0,47, R^2 = 0,99) and clear lower-left legend."
+    }
+  ]
+}

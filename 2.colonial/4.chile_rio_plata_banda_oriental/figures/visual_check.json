@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 1)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "chile_rio_plata_banda_oriental_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp eight-region colonial Chile, Rio de la Plata, and Banda Oriental vector map (1536-1830) in upright equal-area projection without modern Admin-0 borders; all seven callouts (Cordoba, Mendoza, Santiago, La Isla, Concepcion, Buenos Aires, Montevideo) and bottom legend are clear and non-overlapping."
+    },
+    {
+      "file": "chile_rio_plata_banda_oriental_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots 1536-1830 demographic collapse (~1,65M to ~0,79M trough) and recovery to ~1,77M with expanded y-axis headroom (~2,35M) and the legend cleanly positioned at upper center above the 1600-1760 trough with zero marker or curve occlusion; Panel B displays eight 1830 densities (2,78 down to 0,04 inhab./km^2) using European decimals across 0-3,2 ticks."
+    },
+    {
+      "file": "chile_rio_plata_banda_oriental_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 settlements from Buenos Aires (55,4k) and Santiago (54k) down to San Juan (7,8k) on 0-60k ticks with clean European decimals; Panel B renders log-log rank-size (n=177) with crisp MathText power fit (alpha = 0,65, R^2 = 0,95) and clear bottom-left legend."
+    }
+  ]
+}

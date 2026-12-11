@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 2)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "argentina_after_independence_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Upright equal-area vector map of Argentina (1810-2026) with Entre Rios completely intact and Falklands properly excluded as grey background; seven metropolitan callouts (Salta through General Pueyrredon) and 3-column provincial legend are clean with zero overlap."
+    },
+    {
+      "file": "argentina_after_independence_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots Argentine population reaching 46M in 2022 with Buenos Aires, Cordoba, Santa Fe, and CABA clearly distinguished under a non-overlapping legend; Panel B ranks 2022 densities from CABA (6.313) to Corrientes (13) using European number formatting."
+    },
+    {
+      "file": "argentina_after_independence_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A bars rank twelve Argentine settlements from Gran Buenos Aires at 16,22M to Lomas de Zamora at 690,5k on a 0-18M+ axis; Panel B log-log rank-size fit (n=2.057, alpha=1,08, R^2=0,97) uses plain ticks (10 to 10M) and crisp MathText."
+    }
+  ]
+}

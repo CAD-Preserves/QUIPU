@@ -1,0 +1,328 @@
+{
+  "approved_at": "2026-12-07T02:55:20.977Z",
+  "auditor_conv_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 1,
+      "layer_id": "quipu_adm1_preinca_and_inca",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1500.png"
+      ],
+      "recorded_at": "2026-12-07T01:15:11.428Z",
+      "source": "OpenHistoricalMap Contributors (Tiwanaku 400-1000, Wari 500-1100, Chimor 1000-1438, Tawantinsuyu Suyus 1438-1532); Langebaek (1987) Muisca Zipazgo & Zacazgo",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "quipu_adm1_colonial_audiencias_and_hgis",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1600.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1786.png"
+      ],
+      "recorded_at": "2026-12-07T01:15:11.839Z",
+      "source": "Spanish Colonial Audiencias y Gobernaciones (c. 1600, Haring 1947); Stangl, Werner (2020), HGIS de las Indias (1701-1808, extended to emancipation)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "quipu_adm1_republican_1820_1959",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1950.png"
+      ],
+      "recorded_at": "2026-12-07T01:15:12.260Z",
+      "source": "United Provinces (1821); Gran Colombia (1824); OHM Post-Independence Subnational Boundaries; INDEC & CONICET-IGEHCS (2022) Argentina 1869-2022",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "quipu_adm1_modern_1960_2026",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T01:15:12.735Z",
+      "source": "Runfola et al. (2020) geoBoundaries; IPUMS International & INE Chile (1960-1982); INDEC & CONICET-IGEHCS (2022); DANE/INEI/INEC/INE/Statoids",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "quipu_adm2_inca_huamanis_and_colonial",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1500.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1600.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1786.png"
+      ],
+      "recorded_at": "2026-12-07T01:15:13.179Z",
+      "source": "OHM Tawantinsuyu 114 Huamanis (Rowe 1946; Julien 2000; D'Altroy 2015); OHM Colonial L2 (1542-1700); Stangl (2020) HGIS de las Indias Corregimientos & Partidos (1701-1825) + Demografia visitas/padrones",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "quipu_adm2_conicet_argentina_1869_1959",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1950.png"
+      ],
+      "recorded_at": "2026-12-07T01:15:13.469Z",
+      "source": "INDEC & CONICET-IGEHCS (2022), Base cartografica de departamentos de la Republica Argentina 1869-2022",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "quipu_adm2_modern_1960_2026",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T01:15:13.743Z",
+      "source": "Runfola et al. (2020) geoBoundaries ADM2; INDEC & CONICET-IGEHCS (2022); IPUMS Chile; INEI Peru; DANE Colombia; INEC Ecuador; INE Venezuela/Bolivia/Uruguay (124 Municipios)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "quipu_adm3_modern_submunicipal_1961_2026",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm3/QUIPU_adm3_1980.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm3/QUIPU_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm3/QUIPU_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T01:15:14.034Z",
+      "source": "INEI Peru Distritos (1,874); INEC Ecuador & CONALI Parroquias (1,042); INE Venezuela Parroquias (1,144); BCN & INE Chile Comunas (346); INE Bolivia Ley 1551 Andean Municipios (252); INDEC Argentina Fracciones Censales (6,559)",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "QUIPU",
+  "round": 2,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 2 approved: all 5 Round 1 defects resolved across 20 labelled vector QA plots and 7+ individual raster QA plots covering ADM1-ADM3, 0 errors, 1 warning (1700 early-modern), and 3 verified non-artefact straight borders."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T02:47:11.318Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_preinca_and_inca",
+      "notes": "Round 2 ADM1 1500 PASS: 7 divisions covering Cusco, four Inca Suyus, and two Muisca polities, crisp Andean frontiers.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1500.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:11.518Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_colonial_audiencias_and_hgis",
+      "notes": "Round 2 ADM1 1600 PASS: 6 Real Audiencias, Lima 782k and Charcas 543k Toledo Visita enumerations now properly matched.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1600.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:11.633Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_colonial_audiencias_and_hgis",
+      "notes": "Round 2 ADM1 1786 PASS: 41 divisions, 32 enumerated, Intendancy of La Paz 225k capitalised, synthetic FRRPCHLL box fixed.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1786.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:11.779Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_republican_1820_1959",
+      "notes": "Round 2 ADM1 1850 PASS: 87 divisions, 64 enumerated, Colombia 8/8, Venezuela Guayana, Peru, and Uruguay 12/12 all restored.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:11.908Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_republican_1820_1959",
+      "notes": "Round 2 ADM1 1900 PASS: 142 divisions, 137 enumerated across Colombia, Venezuela, Peru, Bolivia, Chile, Argentina, Uruguay.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:12.036Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_republican_1820_1959",
+      "notes": "Round 2 ADM1 1950 PASS: 162 divisions, 159 enumerated across all QUIPU republics with clean national census coverage.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:12.175Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_modern_1960_2026",
+      "notes": "Round 2 ADM1 1980 PASS: 163 divisions, 162 enumerated across modern Andean and Southern Cone departments and provinces.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_1980.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:12.357Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_modern_1960_2026",
+      "notes": "Round 2 ADM1 2000 PASS: 165 divisions, 165 enumerated with complete continental and Dense Zoom departmental coverage.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:36.954Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_modern_1960_2026",
+      "notes": "Round 2 ADM1 2024 PASS: 169 divisions, 169 enumerated across Peru, Colombia, Ecuador, Venezuela, Bolivia, Chile, Argentina, Uruguay.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/QUIPU_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:37.060Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm2_inca_huamanis_and_colonial",
+      "notes": "Round 2 ADM2 1500 PASS: 113 Inca Huamanis cleanly resolved along the Andean spine without frame or boundary artefacts.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1500.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:37.177Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm2_inca_huamanis_and_colonial",
+      "notes": "Round 2 ADM2 1600 PASS: 9 early colonial corregimientos and governorates cleanly resolved across Peru and Venezuela.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1600.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:37.286Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm2_inca_huamanis_and_colonial",
+      "notes": "Round 2 ADM2 1786 PASS: 255 divisions, 189 enumerated, FRRPCHLL synthetic box fixed and Dense Zoom centered on New Granada.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1786.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:37.399Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm2_conicet_argentina_1869_1959",
+      "notes": "Round 2 ADM2 1900 PASS: 422 CONICET Argentina departamentos/partidos cleanly unenumerated grey with zero false name collisions.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:54.024Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm2_conicet_argentina_1869_1959",
+      "notes": "Round 2 ADM2 1950 PASS: 481 CONICET Argentina departamentos/partidos cleanly unenumerated grey without Ayacucho false label.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:54.124Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm2_modern_1960_2026",
+      "notes": "Round 2 ADM2 1980 PASS: 2487 divisions, 1496 enumerated, Peru and Argentina CONICET unenumerated grey with zero name collisions.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_1980.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:54.238Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm2_modern_1960_2026",
+      "notes": "Round 2 ADM2 2000 PASS: 2502 divisions, 2456 enumerated including INDEC Argentina 2010 census counts across Patagonia and Pampas.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:54.339Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm2_modern_1960_2026",
+      "notes": "Round 2 ADM2 2024 PASS: 2629 divisions, 2596 enumerated, Dense Zoom 1242 units fixed and Tarapaca Colombia false match gone.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/QUIPU_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:54.460Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm3_modern_submunicipal_1961_2026",
+      "notes": "Round 2 ADM3 1980 PASS: 1966 divisions, 344 Chilean comunas enumerated, 1631 Peruvian distritos grey without false matches.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm3/QUIPU_adm3_1980.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:54.584Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm3_modern_submunicipal_1961_2026",
+      "notes": "Round 2 ADM3 2000 PASS: 4394 divisions, 4378 enumerated across Chile, Peru, Ecuador, Venezuela, and Andean Bolivia Municipios.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm3/QUIPU_adm3_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:47:54.715Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm3_modern_submunicipal_1961_2026",
+      "notes": "Round 2 ADM3 2024 PASS: 10950 divisions, 10934 enumerated including 6559 INDEC Fracciones Censales across Argentina.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm3/QUIPU_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:48:10.117Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_colonial_audiencias_and_hgis",
+      "notes": "Round 2 ADM1 raster QA 1600 PASS: 6 units, 2 enumerated (Lima and Charcas), pop 1325200 cleanly rasterized.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/qa_adm1_1600.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:48:10.218Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_republican_1820_1959",
+      "notes": "Round 2 ADM1 raster QA 1850 PASS: 86 units, 64 enumerated, pop 8099649 covering Colombia, Venezuela, Peru, Bolivia, Southern Cone.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/qa_adm1_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:48:10.317Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm1_modern_1960_2026",
+      "notes": "Round 2 ADM1 raster QA 2024 PASS: 168 units, 168 enumerated, pop 216126181 across all continental republics.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:48:10.422Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm2_inca_huamanis_and_colonial",
+      "notes": "Round 2 ADM2 raster QA 1780 PASS: 231 units, 168 enumerated, pop 2968794 with crisp HGIS corregimiento boundaries.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/qa_adm2_1780.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:48:10.529Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm2_modern_1960_2026",
+      "notes": "Round 2 ADM2 raster QA 2024 PASS: 1785 units, 1778 enumerated, pop 167516448 across all modern ADM2 jurisdictions.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm2/qa_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:48:10.628Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm3_modern_submunicipal_1961_2026",
+      "notes": "Round 2 ADM3 raster QA 1980 PASS: 1814 units, 324 enumerated (Chile comunas), pop 9074281, Peru distritos cleanly grey.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm3/qa_adm3_1980.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:48:10.725Z",
+      "auditor_id": "1092e65a-dcc9-427a-b504-1b77a6a2d37c",
+      "layer_id": "quipu_adm3_modern_submunicipal_1961_2026",
+      "notes": "Round 2 ADM3 raster QA 2024 PASS: 7446 units, 7430 enumerated, pop 104294917 with INDEC Fracciones and Andean ADM3.",
+      "png": "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "e8a53aa3-6f42-4a68-a31f-9a3a4c58d437"
+}

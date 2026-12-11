@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 1)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "viceroyalty_new_granada_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp eight-region Viceroyalty of New Granada vector map (1538-1830) in upright equal-area projection with zero modern Admin-0 borders; seven callouts (Cartagena, Maracaibo, Caracas, Bogota, Quito, Guayaquil, Cuenca) and the eight-entry bottom legend are cleanly separated."
+    },
+    {
+      "file": "viceroyalty_new_granada_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 1538-1830 collapse from ~4,5M to ~1,3M and recovery to ~2,8M with upper-right legend completely clear of the curve; Panel B displays eight 1830 sub-regional densities (4,41 down to 0,08 inhab./km^2) with European decimal ticks (0/1,5/3/4,5)."
+    },
+    {
+      "file": "viceroyalty_new_granada_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 12 New Granada urban bars led by Quito (36,5k) and Bogota (31,4k) down to 13,6k with clean spacing and European decimals; Panel B renders log-log rank-size (n=1.024, alpha = 0,6, R^2 = 0,98) cleanly."
+    }
+  ]
+}

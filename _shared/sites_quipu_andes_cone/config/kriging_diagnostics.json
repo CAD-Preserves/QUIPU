@@ -1,0 +1,712 @@
+{
+  "active_domestic_catchments": 1599,
+  "adm2_coverage_ratio": 0.7145,
+  "domestic_catchments": 2238,
+  "domestic_site_count_unique_sum": 101856,
+  "generated_at_gmt0": "2026-12-07T23:51:49.914Z",
+  "kriged_raster_stats": {
+    "01_palaeoindian_early_holocene": {
+      "active_cells": 71326,
+      "filename": "01_palaeoindian_early_holocene.png",
+      "max_value": 0.158454,
+      "mean_value": 0.017959,
+      "p50_value": 0.015304,
+      "p90_value": 0.030549,
+      "p99_value": 0.076734,
+      "valid_mask_cells": 105806
+    },
+    "02_middle_holocene_archaic": {
+      "active_cells": 71971,
+      "filename": "02_middle_holocene_archaic.png",
+      "max_value": 0.182743,
+      "mean_value": 0.019724,
+      "p50_value": 0.016776,
+      "p90_value": 0.033171,
+      "p99_value": 0.083302,
+      "valid_mask_cells": 105806
+    },
+    "03_late_archaic_initial_period": {
+      "active_cells": 73140,
+      "filename": "03_late_archaic_initial_period.png",
+      "max_value": 4.657632,
+      "mean_value": 0.033998,
+      "p50_value": 0.019723,
+      "p90_value": 0.066514,
+      "p99_value": 0.253912,
+      "valid_mask_cells": 105806
+    },
+    "04_early_horizon_formative": {
+      "active_cells": 74268,
+      "filename": "04_early_horizon_formative.png",
+      "max_value": 44.27914,
+      "mean_value": 0.094684,
+      "p50_value": 0.029365,
+      "p90_value": 0.173167,
+      "p99_value": 1.136115,
+      "valid_mask_cells": 105806
+    },
+    "05_early_intermediate_regional": {
+      "active_cells": 75187,
+      "filename": "05_early_intermediate_regional.png",
+      "max_value": 31.391575,
+      "mean_value": 0.06959,
+      "p50_value": 0.017972,
+      "p90_value": 0.127669,
+      "p99_value": 0.904098,
+      "valid_mask_cells": 105806
+    },
+    "06_middle_horizon_states": {
+      "active_cells": 75447,
+      "filename": "06_middle_horizon_states.png",
+      "max_value": 26.830666,
+      "mean_value": 0.064597,
+      "p50_value": 0.015109,
+      "p90_value": 0.118356,
+      "p99_value": 0.859726,
+      "valid_mask_cells": 105806
+    },
+    "07_late_intermediate_chiefdoms": {
+      "active_cells": 75733,
+      "filename": "07_late_intermediate_chiefdoms.png",
+      "max_value": 76.943069,
+      "mean_value": 0.19446,
+      "p50_value": 0.039613,
+      "p90_value": 0.360014,
+      "p99_value": 2.703627,
+      "valid_mask_cells": 105806
+    },
+    "08_late_horizon_tawantinsuyu": {
+      "active_cells": 76390,
+      "filename": "08_late_horizon_tawantinsuyu.png",
+      "max_value": 38.089317,
+      "mean_value": 0.114852,
+      "p50_value": 0.021199,
+      "p90_value": 0.213033,
+      "p99_value": 1.693741,
+      "valid_mask_cells": 105806
+    }
+  },
+  "median_voronoi_radius_km": 27.84,
+  "p90_voronoi_radius_km": 50.24,
+  "raw_tau1_dimensionless": 1.7626,
+  "residual_kriging_wls_betas": {
+    "01_palaeoindian_early_holocene": {
+      "beta_0_hab": 0.1868,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.089,
+      "beta_4_coastal": 0.102
+    },
+    "02_middle_holocene_archaic": {
+      "beta_0_hab": 0.1317,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0748,
+      "beta_4_coastal": 0.0988
+    },
+    "03_late_archaic_initial_period": {
+      "beta_0_hab": 0.0939,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0634,
+      "beta_4_coastal": 0.0957
+    },
+    "04_early_horizon_formative": {
+      "beta_0_hab": 0.095,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0611,
+      "beta_4_coastal": 0.0953
+    },
+    "05_early_intermediate_regional": {
+      "beta_0_hab": 0.0571,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0503,
+      "beta_4_coastal": 0.0928
+    },
+    "06_middle_horizon_states": {
+      "beta_0_hab": 0.0397,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0454,
+      "beta_4_coastal": 0.0909
+    },
+    "07_late_intermediate_chiefdoms": {
+      "beta_0_hab": 0.0407,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0444,
+      "beta_4_coastal": 0.0909
+    },
+    "08_late_horizon_tawantinsuyu": {
+      "beta_0_hab": 0.0252,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0393,
+      "beta_4_coastal": 0.0904
+    }
+  },
+  "tau1_dimensionless": 1.35,
+  "tau2_dimensionless": 2.9025,
+  "urban_mask_applied": true,
+  "urban_mask_buffer_radius": 2,
+  "valid_cells": 105806,
+  "variogram_models": {
+    "01_palaeoindian_early_holocene": {
+      "c0_nugget": 0.000008,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 49.63,
+      "empirical_gammas": [
+        0.000005,
+        0.000021,
+        0.000054,
+        0.000065,
+        0.000086,
+        0.000105,
+        0.000119,
+        0.000138,
+        0.000162
+      ],
+      "empirical_u_lags": [
+        0.6678,
+        1.2647,
+        1.7931,
+        2.5347,
+        3.5546,
+        4.8813,
+        6.7409,
+        9.3561,
+        12.6982
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.7826,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.1868,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.089,
+        "beta_4_coastal": 0.102
+      },
+      "residual_r2": 0.9994,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "02_middle_holocene_archaic": {
+      "c0_nugget": 0.000007,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 49.37,
+      "empirical_gammas": [
+        0.000004,
+        0.000018,
+        0.000047,
+        0.000055,
+        0.000073,
+        0.00009,
+        0.000102,
+        0.000118,
+        0.000138
+      ],
+      "empirical_u_lags": [
+        0.6678,
+        1.2647,
+        1.7931,
+        2.5347,
+        3.5546,
+        4.8813,
+        6.7409,
+        9.3561,
+        12.6982
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.7732,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.1317,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0748,
+        "beta_4_coastal": 0.0988
+      },
+      "residual_r2": 0.9993,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "03_late_archaic_initial_period": {
+      "c0_nugget": 0.000019,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 51.73,
+      "empirical_gammas": [
+        0.000013,
+        0.000056,
+        0.000113,
+        0.000135,
+        0.000183,
+        0.000224,
+        0.000257,
+        0.000294,
+        0.000352
+      ],
+      "empirical_u_lags": [
+        0.6678,
+        1.2647,
+        1.7931,
+        2.5347,
+        3.5546,
+        4.8813,
+        6.7409,
+        9.3561,
+        12.6982
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.858,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0939,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0634,
+        "beta_4_coastal": 0.0957
+      },
+      "residual_r2": 0.9994,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "04_early_horizon_formative": {
+      "c0_nugget": 0.000055,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 48.25,
+      "empirical_gammas": [
+        0.000072,
+        0.000248,
+        0.000387,
+        0.000441,
+        0.000609,
+        0.000727,
+        0.00082,
+        0.000893,
+        0.001051
+      ],
+      "empirical_u_lags": [
+        0.6678,
+        1.2647,
+        1.7931,
+        2.5347,
+        3.5546,
+        4.8813,
+        6.7409,
+        9.3561,
+        12.6982
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.7329,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.095,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0611,
+        "beta_4_coastal": 0.0953
+      },
+      "residual_r2": 0.9994,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "05_early_intermediate_regional": {
+      "c0_nugget": 0.000041,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 49.36,
+      "empirical_gammas": [
+        0.000048,
+        0.000163,
+        0.000281,
+        0.000339,
+        0.000455,
+        0.000543,
+        0.000608,
+        0.000672,
+        0.000784
+      ],
+      "empirical_u_lags": [
+        0.6678,
+        1.2647,
+        1.7931,
+        2.5347,
+        3.5546,
+        4.8813,
+        6.7409,
+        9.3561,
+        12.6982
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.7728,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0571,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0503,
+        "beta_4_coastal": 0.0928
+      },
+      "residual_r2": 0.9994,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "06_middle_horizon_states": {
+      "c0_nugget": 0.000215,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 76.76,
+      "empirical_gammas": [
+        0.000204,
+        0.00015,
+        0.000264,
+        0.000316,
+        0.000418,
+        0.000499,
+        0.000562,
+        0.000627,
+        0.000738
+      ],
+      "empirical_u_lags": [
+        0.6678,
+        1.2647,
+        1.7931,
+        2.5347,
+        3.5546,
+        4.8813,
+        6.7409,
+        9.3561,
+        12.6982
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.3515,
+      "raw_tau1_dimensionless": 2.757,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0397,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0454,
+        "beta_4_coastal": 0.0909
+      },
+      "residual_r2": 0.9802,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "07_late_intermediate_chiefdoms": {
+      "c0_nugget": 0.000659,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 75.7,
+      "empirical_gammas": [
+        0.000607,
+        0.000552,
+        0.000866,
+        0.000985,
+        0.00134,
+        0.001619,
+        0.001807,
+        0.001989,
+        0.002305
+      ],
+      "empirical_u_lags": [
+        0.6678,
+        1.2647,
+        1.7931,
+        2.5347,
+        3.5546,
+        4.8813,
+        6.7409,
+        9.3561,
+        12.6982
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.2972,
+      "raw_tau1_dimensionless": 2.719,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0407,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0444,
+        "beta_4_coastal": 0.0909
+      },
+      "residual_r2": 0.9807,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "08_late_horizon_tawantinsuyu": {
+      "c0_nugget": 0.000074,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 48.21,
+      "empirical_gammas": [
+        0.000084,
+        0.000316,
+        0.000481,
+        0.000575,
+        0.000745,
+        0.000909,
+        0.001025,
+        0.001159,
+        0.001371
+      ],
+      "empirical_u_lags": [
+        0.6678,
+        1.2647,
+        1.7931,
+        2.5347,
+        3.5546,
+        4.8813,
+        6.7409,
+        9.3561,
+        12.6982
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.7316,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0252,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0393,
+        "beta_4_coastal": 0.0904
+      },
+      "residual_r2": 0.9994,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    }
+  },
+  "wls_covariates_active": true,
+  "arch_crowd_share": 0,
+  "arch_regional_share": 0.9866,
+  "jurisdiction_arch_coverage": {
+    "peru": {
+      "total_sites": 26445,
+      "regional_sites": 26043,
+      "primary_sites": 26043,
+      "national_register_sites": 25248,
+      "regional_monograph_sites": 795,
+      "radiocarbon_db_sites": 402,
+      "crowd_sites": 0,
+      "regional_share": 0.9848,
+      "crowd_share": 0,
+      "distinct_primary_regional_sources": 8,
+      "regional_sources": [
+        "arkush_andes_monograph",
+        "cadb_wankarani_mcandrews",
+        "coomes2021_loreto_monograph",
+        "marsh2019_titicaca_monograph",
+        "marsh2023_tiwanaku_monograph",
+        "peru_sigda_mincul",
+        "peru_sigda_qhapaq_nan",
+        "sales2021_andes_monograph"
+      ]
+    },
+    "colombia_venezuela_ecuador": {
+      "total_sites": 51428,
+      "regional_sites": 51308,
+      "primary_sites": 51308,
+      "national_register_sites": 19070,
+      "regional_monograph_sites": 32238,
+      "radiocarbon_db_sites": 120,
+      "crowd_sites": 0,
+      "regional_share": 0.9977,
+      "crowd_share": 0,
+      "distinct_primary_regional_sources": 9,
+      "regional_sources": [
+        "colombia_cadb_muisca",
+        "colombia_cadb_regional",
+        "colombia_col14_monograph",
+        "colombia_icanh_esculturas",
+        "colombia_icanh_sitios",
+        "colombia_ideca_bogota",
+        "colombia_tairona_monograph",
+        "ecuador_cadb_monograph",
+        "venezuela_radiocarbon_syntheses"
+      ]
+    },
+    "southern_cone": {
+      "total_sites": 23983,
+      "regional_sites": 23144,
+      "primary_sites": 23144,
+      "national_register_sites": 20721,
+      "regional_monograph_sites": 2423,
+      "radiocarbon_db_sites": 839,
+      "crowd_sites": 0,
+      "regional_share": 0.965,
+      "crowd_share": 0,
+      "distinct_primary_regional_sources": 9,
+      "regional_sources": [
+        "argentina_idacor_conicet",
+        "argentina_ign_wfs",
+        "argentina_radiocarbon_syntheses",
+        "chile_arkg_imfd",
+        "chile_cmn_acreditado",
+        "chile_cmn_complementarios",
+        "chile_cmn_no_validado",
+        "chile_radiocarbon_syntheses",
+        "uruguay_radiocarbon_syntheses"
+      ]
+    }
+  },
+  "source_provenance_breakdown": {
+    "total_sites": 101856,
+    "primary_regional_institutional_sites": 100495,
+    "national_register_sites": 65039,
+    "regional_monograph_sites": 35456,
+    "radiocarbon_db_sites": 1361,
+    "crowd_sites": 0,
+    "regional_share": 0.9866,
+    "crowd_share": 0,
+    "distinct_primary_regional_sources": 26,
+    "by_source": {
+      "colombia_cadb_regional": {
+        "count": 25395,
+        "source_tier": "academic_monograph"
+      },
+      "peru_sigda_mincul": {
+        "count": 21921,
+        "source_tier": "national_register"
+      },
+      "colombia_icanh_sitios": {
+        "count": 18908,
+        "source_tier": "national_register"
+      },
+      "chile_cmn_acreditado": {
+        "count": 10828,
+        "source_tier": "national_register"
+      },
+      "chile_cmn_no_validado": {
+        "count": 5500,
+        "source_tier": "national_register"
+      },
+      "ecuador_cadb_monograph": {
+        "count": 3330,
+        "source_tier": "academic_monograph"
+      },
+      "peru_sigda_qhapaq_nan": {
+        "count": 3327,
+        "source_tier": "national_register"
+      },
+      "argentina_idacor_conicet": {
+        "count": 2491,
+        "source_tier": "national_register"
+      },
+      "colombia_cadb_muisca": {
+        "count": 2408,
+        "source_tier": "academic_monograph"
+      },
+      "chile_arkg_imfd": {
+        "count": 2368,
+        "source_tier": "academic_monograph"
+      },
+      "chile_cmn_complementarios": {
+        "count": 1609,
+        "source_tier": "national_register"
+      },
+      "colombia_col14_monograph": {
+        "count": 738,
+        "source_tier": "academic_monograph"
+      },
+      "chile_radiocarbon_syntheses": {
+        "count": 518,
+        "source_tier": "academic_monograph"
+      },
+      "colombia_tairona_monograph": {
+        "count": 366,
+        "source_tier": "academic_monograph"
+      },
+      "coomes2021_loreto_monograph": {
+        "count": 335,
+        "source_tier": "academic_monograph"
+      },
+      "argentina_radiocarbon_syntheses": {
+        "count": 335,
+        "source_tier": "academic_monograph"
+      },
+      "andes_xronos_c14": {
+        "count": 332,
+        "source_tier": "global_radiocarbon"
+      },
+      "argentina_ign_wfs": {
+        "count": 293,
+        "source_tier": "national_register"
+      },
+      "arkush_andes_monograph": {
+        "count": 133,
+        "source_tier": "academic_monograph"
+      },
+      "cadb_wankarani_mcandrews": {
+        "count": 131,
+        "source_tier": "academic_monograph"
+      },
+      "colombia_icanh_esculturas": {
+        "count": 117,
+        "source_tier": "national_register"
+      },
+      "marsh2023_tiwanaku_monograph": {
+        "count": 81,
+        "source_tier": "academic_monograph"
+      },
+      "marsh2019_titicaca_monograph": {
+        "count": 68,
+        "source_tier": "academic_monograph"
+      },
+      "venezuela_radiocarbon_syntheses": {
+        "count": 61,
+        "source_tier": "academic_monograph"
+      },
+      "ecuador_radiocarbon_syntheses": {
+        "count": 59,
+        "source_tier": "global_radiocarbon"
+      },
+      "andes_c14bazaar": {
+        "count": 58,
+        "source_tier": "global_radiocarbon"
+      },
+      "sales2021_andes_monograph": {
+        "count": 47,
+        "source_tier": "academic_monograph"
+      },
+      "colombia_ideca_bogota": {
+        "count": 45,
+        "source_tier": "national_register"
+      },
+      "uruguay_radiocarbon_syntheses": {
+        "count": 41,
+        "source_tier": "academic_monograph"
+      },
+      "andes_p3k14c_2025": {
+        "count": 12,
+        "source_tier": "global_radiocarbon"
+      },
+      "colombia_radiocarbon_syntheses": {
+        "count": 1,
+        "source_tier": "global_radiocarbon"
+      }
+    }
+  },
+  "subadmin_hgis_mass_conservation": {
+    "deferred_to_stage_a": true,
+    "scaling_mode": "discrete_scanline"
+  },
+  "preta_frontier_harmonisation": {
+    "border_pixels": 1690,
+    "elapsed_seconds": 32.23,
+    "harmonised_years": 52
+  }
+}

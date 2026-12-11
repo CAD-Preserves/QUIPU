@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 1)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "inca_empire_tawantinsuyu_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp five-region Tawantinsuyu vector map (1438AD-1532) covering Cusco Imperial Heartland and the four suyus in upright equal-area projection with zero modern Admin-0 borders; seven callouts (Quito, Tomebamba, Chan Chan Inca, Hatun Xauxa, Pachacamac Inca, Cusco, Chincha Inca) remain cleanly separated."
+    },
+    {
+      "file": "inca_empire_tawantinsuyu_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots Tawantinsuyu expansion from 1438 to 1525 peak (~9,5M) and 1532 dip (~8,3M) with unobstructed upper-left legend; Panel B contrasts 1532 densities led by Cusco Imperial Heartland (83) over Chinchaysuyu (6,7) down to Antisuyu (2,46) with European commas."
+    },
+    {
+      "file": "inca_empire_tawantinsuyu_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A lists 12 imperial settlements led by Cusco (145k) and Tomebamba (46,8k) down to Vilcashuaman (19,8k) on 0-150k ticks; Panel B displays log-log rank-size (n=109) with crisp MathText power fit (alpha = 0,74, R^2 = 0,98) and clear bottom-left legend."
+    }
+  ]
+}

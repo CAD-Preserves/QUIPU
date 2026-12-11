@@ -1,0 +1,95 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "QUIPU",
+  "updated_at_utc": "2026-12-07T02:37:29Z",
+  "entries": [
+    {
+      "year_start": -10000,
+      "year_end": 399,
+      "adm1": "unattested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Pre-Tiwanaku/Wari Formative horizons across the Andes and Southern Cone lack attested sub-administrative territorial provinces."
+    },
+    {
+      "year_start": 400,
+      "year_end": 1438,
+      "adm1": "partially_attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Pre-Inca Andean polities (Tiwanaku 400–1000, Wari 500–1100, Chimor 1000–1438) attested at regional ADM1 scale; lower administrative divisions and Southern Cone/Orinoco chiefdoms lack cartographic boundary attestation."
+    },
+    {
+      "year_start": 1439,
+      "year_end": 1533,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "unattested",
+      "reason": "Tawantinsuyu (Inca Empire) four Suyus and Cusco core at ADM1 with 114 Huamanis at ADM2, alongside the Muisca Zipazgo and Zacazgo (1451–1538); Araucanía, Chaco, and Patagonia lie outside state territories."
+    },
+    {
+      "year_start": 1534,
+      "year_end": 1541,
+      "adm1": "partially_attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Spanish Conquest transition prior to the 1542 establishment of the Viceroyalty of Peru and Real Audiencias."
+    },
+    {
+      "year_start": 1542,
+      "year_end": 1700,
+      "adm1": "attested",
+      "adm2": "partially_attested",
+      "adm3": "unattested",
+      "reason": "Six Real Audiencias and colonial governorates (Lima, Charcas, Quito, Santa Fe de Bogotá, Chile, Venezuela) at ADM1, with OHM-attested corregimientos and governorates in Peru, Charcas, Chile, and Venezuela at ADM2."
+    },
+    {
+      "year_start": 1701,
+      "year_end": 1825,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "unattested",
+      "reason": "HGIS de las Indias Provincias and Bourbon Intendencias at ADM1 and Corregimientos/Jurisdicciones/Partidos at ADM2 across Peru, Charcas, New Granada, Quito, Venezuela, Chile, and Río de la Plata, paired with Demografía Territorios visitas/padrones."
+    },
+    {
+      "year_start": 1826,
+      "year_end": 1868,
+      "adm1": "attested",
+      "adm2": "unattested",
+      "adm3": "unattested",
+      "reason": "Post-independence republican provinces and departments (1821 Argentina, 1824 Gran Colombia, OHM Andean republics) attested at ADM1; systematic republic-wide ADM2 boundary surveys begin with the 1869 Argentine census."
+    },
+    {
+      "year_start": 1869,
+      "year_end": 1959,
+      "adm1": "attested",
+      "adm2": "attested_partial",
+      "adm3": "unattested",
+      "reason": "Full ADM1 departmental/provincial coverage across all QUIPU republics; CONICET–INDEC Argentina Departamentos/Partidos continuous at ADM2 (boundaries attested 1869–1984; INDEC departmental census counts 1985–2026) while Andean republics lack pre-1960 digital ADM2 polygons."
+    },
+    {
+      "year_start": 1960,
+      "year_end": 1973,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "partially_attested",
+      "reason": "Full ADM1 and ADM2 coverage (Bolivia 1960+, Chile IPUMS 1960/1970, Peru 1961+, Venezuela 1961+, Ecuador 1962+, Colombia 1964+, Argentina CONICET); Peru Distritos attested at ADM3 from 1961."
+    },
+    {
+      "year_start": 1974,
+      "year_end": 2009,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "attested_partial",
+      "reason": "Complete ADM1/ADM2 hierarchy across continental republics plus ADM3 Distritos (Peru), Comunas (Chile 1974+), Parroquias (Venezuela 1989+, Ecuador 1990+), and Andean Municipios (Bolivia Law 1551 1994+)."
+    },
+    {
+      "year_start": 2010,
+      "year_end": 2026,
+      "adm1": "attested",
+      "adm2": "attested",
+      "adm3": "attested_partial",
+      "reason": "Full ADM1/ADM2 coverage incl. Uruguay 124 Municipios at ADM2 (two-tier constitutional system) plus ADM3 across Peru, Ecuador, Venezuela, Chile, Andean Bolivia, and Argentina (6,559 INDEC Fracciones Censales 2018+); Colombia omits 32,130 sub-pixel Veredas below 5-arcmin resolution without Vereda-level DANE census totals."
+    }
+  ]
+}

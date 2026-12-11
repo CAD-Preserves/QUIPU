@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "verified_by": "Independent Read-Only Figure Verifier (Part 2)",
+  "verified_date": "2026-11-23",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "andean_bolivia_independence_regional_map.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Upright equal-area vector map restricted strictly to the six Andean highland departments of Bolivia (Chuquisaca, Cochabamba, La Paz, Oruro, Potosi, Tarija) with Salar de Uyuni cutout; all seven city labels and the 6-unit legend are sharp and non-overlapping."
+    },
+    {
+      "file": "andean_bolivia_independence_population_trajectory.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots Andean Bolivia total rising from 1M to 7,7M across 1831-2026 with four top departments cleanly below the upper-left legend; Panel B bars show all six highland departmental densities in 2026 from Cochabamba (34,5) to Potosi (7,8)."
+    },
+    {
+      "file": "andean_bolivia_independence_urban_hierarchy.png",
+      "status": "pass",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks twelve highland settlements from La Paz - El Alto at 2,43M to Villa Tunari at 93,7k with European decimals on a 0-2,4M+ axis; Panel B rank-size plot (n=247, alpha=1, R^2=0,96) uses plain 1k-1M log ticks and crisp MathText."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "project": "QUIPU",
+  "domain": "sites_quipu_andes_cone",
+  "verified_date": "2026-12-05",
+  "verified_by": "QUIPU Krige Engineer Subagent (optical read_file inspection)",
+  "inspected_sheets": [
+    {
+      "file": "diagnostics_visual/kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "status": "pass",
+      "cartographic_notes": "Optically inspected all 4 panels via read_file after 2026-12-05T10:13:13Z re-render via render_quipu_kriging_visuals.py: Panel (B) title '(B) Kriged: 05_early_intermediate_regional' is completely unclipped; Andean cordillera, Peruvian coastal valleys, Titicaca/Valencia/Momposina/Llanquihue water bodies, Atacama hyper-arid zone, and >4650 m summits resolve cleanly with zero submerged water leaks and zero modern border walls."
+    },
+    {
+      "file": "diagnostics_visual/population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "status": "pass",
+      "cartographic_notes": "Optically inspected all 4 panels via read_file after 2026-12-05T10:13:13Z re-render via render_quipu_kriging_visuals.py: Panel (B) title '(B) Kriged: 07_late_intermediate_chiefdoms' is completely unclipped; Panel (C) popc_1900 cleanly suppresses Santa Cruz (1,908.1) south of -46S against Chubut (6,046.05), conserves all 140/143 enumerated 1900AD units (20,279,120 target/actual) and all 1850AD units, and has 0 submerged inland water cells."
+    },
+    {
+      "file": "diagnostics_visual/06_velkscala_quipu_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": false,
+      "status": "blocked_by_stage_e_scope",
+      "cartographic_notes": "Optically inspected 2026-11-24 Velkscala verification sheet via read_file: global population_Velkscala/population_rasters/population_1900.png (2026-11-24 12:58:16) is outside QUIPU isolation scope and still contains stale PRETA (PRY/BRA) and pre-fix QUIPU surfaces; requires Coordinator Stage E run (run_quipu_stage_e.js --phase=substrata/ij/velk + render_quipu_stage_e_verification.py) after all regional kriging updates complete."
+    }
+  ]
+}
