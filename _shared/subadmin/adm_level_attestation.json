@@ -1,7 +1,7 @@
 {
   "schema_version": "4.0_adm123_attestation",
   "region": "QUIPU",
-  "updated_at_utc": "2026-12-07T02:37:29Z",
+  "updated_at_utc": "2026-12-12T16:40:46Z",
   "entries": [
     {
       "year_start": -10000,
@@ -65,7 +65,7 @@
       "adm1": "attested",
       "adm2": "attested_partial",
       "adm3": "unattested",
-      "reason": "Full ADM1 departmental/provincial coverage across all QUIPU republics; CONICET–INDEC Argentina Departamentos/Partidos continuous at ADM2 (boundaries attested 1869–1984; INDEC departmental census counts 1985–2026) while Andean republics lack pre-1960 digital ADM2 polygons."
+      "reason": "Full ADM1 departmental/provincial coverage across all QUIPU republics; CONICET–INDEC Argentina Departamentos/Partidos boundaries attested at ADM2 from 1869 onward (unenumerated in VISCOUNT ADM2 rasters pending harmonized municipal tabular join) while Andean republics lack pre-1960 digital ADM2 polygons."
     },
     {
       "year_start": 1960,
@@ -81,15 +81,15 @@
       "adm1": "attested",
       "adm2": "attested",
       "adm3": "attested_partial",
-      "reason": "Complete ADM1/ADM2 hierarchy across continental republics plus ADM3 Distritos (Peru), Comunas (Chile 1974+), Parroquias (Venezuela 1989+, Ecuador 1990+), and Andean Municipios (Bolivia Law 1551 1994+)."
+      "reason": "Complete ADM1/ADM2 hierarchy across continental republics plus ADM3 Distritos (Peru enumerated 2007+), Comunas (Chile 1975+), Parroquias (Venezuela 2000+, Ecuador 1990+), and Andean Municipios (Bolivia 2001+); pre-census boundary horizons remain unenumerated."
     },
     {
       "year_start": 2010,
       "year_end": 2026,
       "adm1": "attested",
-      "adm2": "attested",
-      "adm3": "attested_partial",
-      "reason": "Full ADM1/ADM2 coverage incl. Uruguay 124 Municipios at ADM2 (two-tier constitutional system) plus ADM3 across Peru, Ecuador, Venezuela, Chile, Andean Bolivia, and Argentina (6,559 INDEC Fracciones Censales 2018+); Colombia omits 32,130 sub-pixel Veredas below 5-arcmin resolution without Vereda-level DANE census totals."
+      "adm2": "partially_attested",
+      "adm3": "partially_attested",
+      "reason": "Full ADM1 coverage and ADM2/ADM3 enumerations across Peru, Ecuador, Colombia, Chile, Bolivia, and Uruguay (Censo 2023); Argentina ADM2 CONICET polygons in rasters/adm2/ are unenumerated (`population: null`, `do_not_scale: true`), while Argentina Fracciones Censales (`QUIPU::ARG_ADM3_*`) are enumerated in rasters/adm3/subadmin_adm3_meta_2022.json, and Venezuela ADM2/ADM3 are unenumerated (`do_not_scale: true`) pending unscrambled municipal/parish tabular sources."
     }
   ]
 }
